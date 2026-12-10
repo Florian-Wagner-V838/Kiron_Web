@@ -3,12 +3,395 @@
  "label": "English",
  "pairs": [
   [
-   "<title>Kiron — kiron.tech — Das ERP für die, die wirklich produzieren</title>",
-   "<title>Kiron — kiron.tech — The ERP for the people who actually produce</title>"
+   "Für Ihre Mitarbeiter bedeutet das: <strong style=\"color:var(--ink);\">Kassenzettel fotografieren</strong> statt abtippen. <strong style=\"color:var(--ink);\">Mails automatisch zuordnen</strong> statt weiterleiten. <strong style=\"color:var(--ink);\">Kundenbestellungen einlesen</strong> und die eigenen Artikel automatisch zuordnen lassen. Weniger Verwaltung, mehr Wertschöpfung.",
+   "For your staff that means: <strong style=\"color:var(--ink);\">photograph receipts</strong> instead of typing them up. <strong style=\"color:var(--ink);\">Match emails automatically</strong> instead of forwarding them. <strong style=\"color:var(--ink);\">Read in customer orders</strong> and have them matched to your own articles automatically. Less admin, more value created."
   ],
   [
-   "content=\"Kiron digitalisiert den Shopfloor des deutschen Mittelstands. Ohne Enterprise-ERP-Overhead, ohne Berater, ohne Kompromisse. In einem Tag einsatzbereit.\"",
-   "content=\"Kiron digitises the shop floor of German SMEs. No enterprise ERP overhead, no consultants, no compromises. Ready to use in one day.\""
+   "<p class=\"faq-a\">Ja — 30 Tage lang, mit dem Funktionsumfang des gewählten Pakets. Die Testphase endet automatisch: Sie müssen nicht kündigen, und solange Sie nicht selbst einen Plan buchen, entstehen keine Kosten. Auch jede Extension, die Sie noch nicht gebucht haben, können Sie 30 Tage kostenlos ausprobieren.</p>",
+   "<p class=\"faq-a\">Yes — for 30 days, with the scope of the package you choose. The trial ends automatically: you do not have to cancel, and as long as you do not book a plan yourself, no costs arise. Any extension you have not booked yet can also be tried free for 30 days.</p>"
+  ],
+  [
+   "<p class=\"faq-a\">Primär: Maschinenbau, Metallverarbeitung, Kunststoff, Composite, Sondermaschinenbau, Holz & Möbel und der Handel mit technischen Gütern. Grundregel: Wenn Sie Aufträge haben, Maschinen und Mitarbeiter — passt Kiron. Wenn Sie Serienfertigung mit 10.000 Einheiten täglich haben, sind Sie bei Enterprise-ERP besser aufgehoben.</p>",
+   "<p class=\"faq-a\">Primarily: mechanical engineering, metalworking, plastics, composites, special-purpose machinery, wood & furniture and the trade in technical goods. Rule of thumb: if you have orders, machines and staff, Kiron fits. If you run series production of 10,000 units a day, an enterprise ERP is the better place for you.</p>"
+  ],
+  [
+   "<p class=\"faq-a\">LENA ist Ihr KI-Assistent — ab Starter inklusive mit 2.500 Credits/Monat für Chat und Spracheingabe. Im Professional kommen 15.000 Credits, Mail-Klassifikation und Kassenzettel-OCR dazu. Weitere Credits werden nach Verbrauch abgerechnet.</p>",
+   "<p class=\"faq-a\">LENA is your AI assistant — included from Starter with 2,500 credits a month for chat and voice input. Professional adds 15,000 credits, mail classification and receipt OCR. Additional credits are billed by usage.</p>"
+  ],
+  [
+   "    answer: 'Sie testen Kiron <strong>30 Tage kostenlos</strong> — mit dem Funktionsumfang des gewählten Pakets.<br><br>' +\n            'Die Testphase endet automatisch. Sie müssen nicht kündigen, und es werden keine Zahlungsdaten benötigt, ' +\n            'solange Sie nicht selbst einen Plan buchen. Auch jede noch nicht gebuchte Extension können Sie 30 Tage kostenlos ausprobieren.'",
+   "    answer: 'You can try Kiron <strong>free for 30 days</strong> — with the scope of the package you choose.<br><br>' +\n            'The trial ends automatically. You do not have to cancel, and no payment details are needed ' +\n            'as long as you do not book a plan yourself. Any extension you have not booked yet can also be tried free for 30 days.'"
+  ],
+  [
+   "    answer: 'Wenige Wochen statt Monate:<br><br>' +\n            '<strong>Schritt 1</strong> — 30 Minuten Live-Demo an Ihren eigenen Belegen, direkt mit den Gründern<br>' +\n            '<strong>Schritt 2</strong> — 30 Tage Test mit dem gewählten Paket; Artikel und Kontakte übernehmen wir aus Ihren Listen<br>' +\n            '<strong>Schritt 3</strong> — Start mit Begleitung, die ersten Belege laufen gemeinsam über Kiron<br>' +\n            '<strong>Schritt 4</strong> — laufender Betrieb, neue Funktionen kommen per Update<br><br>' +\n            'Kein externer Berater, kein Implementierungsprojekt. Das Onboarding ist im Preis enthalten.'",
+   "    answer: 'A few weeks instead of months:<br><br>' +\n            '<strong>Step 1</strong> — 30-minute live demo with your own documents, directly with the founders<br>' +\n            '<strong>Step 2</strong> — 30-day trial with the package you choose; we take over articles and contacts from your lists<br>' +\n            '<strong>Step 3</strong> — guided start, the first documents run through Kiron together with us<br>' +\n            '<strong>Step 4</strong> — day-to-day operation, new features arrive as updates<br><br>' +\n            'No external consultant, no implementation project. Onboarding is included in the price.'"
+  ],
+  [
+   "    answer: 'Live: Stammdaten &amp; Dokumente, Verkauf &amp; Aufträge, Einkauf &amp; Beschaffung, ' +\n            'Lager &amp; Inventur, Finanzen &amp; E-Rechnung, LENA (KI) sowie Plattform, Mobil &amp; Sicherheit. Im Pilot: Produktion &amp; Shopfloor und Engineering.<br><br>' +\n            'Heute buchbare Extensions: Hausverwaltung, Projekte &amp; Programm-Manager, 3D-Viewer und E-Rechnung; weitere Branchenmodule im Pilot auf Anfrage. ' +\n            '<a href=\"#solution\" onclick=\"closeChat(true)\">Module ansehen →</a>'",
+   "    answer: 'Live: master data &amp; documents, sales &amp; orders, purchasing &amp; procurement, ' +\n            'inventory &amp; stocktaking, finance &amp; e-invoicing, LENA (AI) and platform, mobile &amp; security. As a pilot: production &amp; shop floor and engineering.<br><br>' +\n            'Extensions bookable today: property management, projects &amp; programme manager, 3D viewer and e-invoicing; further industry modules as a pilot on request. ' +\n            '<a href=\"#solution\" onclick=\"closeChat(true)\">View the modules →</a>'"
+  ],
+  [
+   "    answer: 'Ich bin der KI-Assistent in Kiron und kenne Ihre Aufträge, Bestände und Lieferanten.<br><br>' +\n            'Ab <strong>Starter</strong>: Chat und Spracheingabe auf Deutsch, 2.500 Credits pro Monat.<br>' +\n            'Ab <strong>Professional</strong>: Mail-Klassifikation, Kassenzettel-OCR, Alerts, 15.000 Credits.<br>' +\n            'Ab <strong>Enterprise</strong>: Dokument-Trainer, 60.000 Credits; Zeichnungs-Analyse im Pilot.<br><br>' +\n            'Weitere Credits werden nach Verbrauch abgerechnet.<br><br>' +\n            '<em>Hinweis: Hier auf der Website antworte ich aus einem festen Fragenkatalog — im Produkt arbeite ich auf Ihren echten Daten.</em>'",
+   "    answer: 'I am the AI assistant inside Kiron and I know your orders, stock and suppliers.<br><br>' +\n            'From <strong>Starter</strong>: chat and voice input, 2,500 credits per month.<br>' +\n            'From <strong>Professional</strong>: mail classification, receipt OCR, alerts, 15,000 credits.<br>' +\n            'From <strong>Enterprise</strong>: document trainer, 60,000 credits; drawing analysis as a pilot.<br><br>' +\n            'Additional credits are billed by usage.<br><br>' +\n            '<em>Please note: here on the website I answer from a fixed set of questions — in the product I work on your real data.</em>'"
+  ],
+  [
+   "<meta name=\"description\" content=\"Kiron ist das ERP für produzierende KMU: Vertrieb, Einkauf, Lager und Finanzen in einem System, mit der KI-Assistentin LENA. Ohne Enterprise-ERP-Overhead, ohne Berater.\">",
+   "<meta name=\"description\" content=\"Kiron is the ERP for manufacturing SMEs: sales, purchasing, inventory and finance in one system, with the AI assistant LENA. No enterprise-ERP overhead, no consultants.\">"
+  ],
+  [
+   "    <p class=\"hero-sub\">\n      Vertrieb, Einkauf, Lager und Finanzen in einem System — ohne Enterprise-ERP-Overhead,\n      ohne Berater, ohne monatelanges Implementierungsprojekt.\n      Mit der KI-Assistentin LENA.\n    </p>",
+   "    <p class=\"hero-sub\">\n      Sales, purchasing, inventory and finance in one system — without enterprise-ERP overhead,\n      without consultants, without a months-long implementation project.\n      With the AI assistant LENA.\n    </p>"
+  ],
+  [
+   "<span class=\"hstat-val\">1 System</span>",
+   "<span class=\"hstat-val\">1 system</span>"
+  ],
+  [
+   "<span class=\"hstat-lbl\">vom Angebot bis DATEV</span>",
+   "<span class=\"hstat-lbl\">from quote to DATEV</span>"
+  ],
+  [
+   "<span class=\"hstat-lbl\">Oberfläche in drei Sprachen</span>",
+   "<span class=\"hstat-lbl\">interface in three languages</span>"
+  ],
+  [
+   "<span class=\"ticker-item\">Vertrieb & Rechnungen</span>",
+   "<span class=\"ticker-item\">Sales & invoicing</span>",
+   2
+  ],
+  [
+   "<span class=\"ticker-item\">Einkauf & BANF</span>",
+   "<span class=\"ticker-item\">Purchasing & requisitions</span>",
+   2
+  ],
+  [
+   "<span class=\"ticker-item\">Lager mit Charge & MHD</span>",
+   "<span class=\"ticker-item\">Inventory with batch & BBD</span>",
+   2
+  ],
+  [
+   "<span class=\"ticker-item\">E-Rechnung</span>",
+   "<span class=\"ticker-item\">E-invoicing</span>",
+   2
+  ],
+  [
+   "<span class=\"ticker-item\">Monatlich kündbar</span>",
+   "<span class=\"ticker-item\">Cancel monthly</span>",
+   2
+  ],
+  [
+   "<p>Enterprise-ERP-Anbieter sind für Ihren Betrieb zu komplex, zu teuer und zu starr. Viele bestehende Mittelstandslösungen sind veraltet und nicht auf moderne Abläufe ausgelegt.</p>",
+   "<p>Enterprise ERP vendors are too complex, too expensive and too rigid for your business. Many existing mid-market solutions are outdated and not built for modern workflows.</p>"
+  ],
+  [
+   "          1×<br>\n          <span class=\"problem-badge-lbl\">erfassen statt abtippen</span>",
+   "          1×<br>\n          <span class=\"problem-badge-lbl\">enter once, never retype</span>"
+  ],
+  [
+   "<p class=\"lead light-lead\">Vom Angebot bis zur Buchhaltung, vollständig integriert — kein Modul-Dschungel, keine Insellösungen. Jede Kachel zeigt, ob ein Bereich heute live ist oder im Pilot läuft.</p>",
+   "<p class=\"lead light-lead\">From quote to bookkeeping, fully integrated — no module jungle, no isolated tools. Each tile shows whether an area is live today or running as a pilot.</p>"
+  ],
+  [
+   "<p class=\"module-desc\">Angebot, Auftrag, Lieferschein und Rechnung als eine Belegkette. Steuerart je Kunde (Inland, EU, Drittland, § 13b), Vorkasse- und Anzahlungsrechnungen, Versandmenü mit Etiketten und Gefahrgut-Angaben, Mahnwesen.</p>",
+   "<p class=\"module-desc\">Quote, order, delivery note and invoice as one document chain. Tax treatment per customer (domestic, EU, non-EU, reverse charge), prepayment and down-payment invoices, shipping menu with labels and dangerous-goods data, dunning.</p>"
+  ],
+  [
+   "<p class=\"module-desc\">Bestellanforderungen auch mobil mit Foto und Freigabe nach Betrag, Bestellungen in Gebinden, Wareneingangsrückstand je Position. Eingangsrechnungen werden gegen Bestellung und Wareneingang geprüft, die Freigabe ist zuschaltbar.</p>",
+   "<p class=\"module-desc\">Purchase requisitions, also on mobile with a photo and approval above a set amount, orders in packs, goods-receipt backlog per line. Supplier invoices are checked against order and goods receipt, with optional approval.</p>"
+  ],
+  [
+   "<p class=\"module-desc\">Charge, Seriennummer und MHD mit Entnahme nach Ablaufdatum, mehrere Einheiten je Artikel, Inventur am Arbeitsplatz und am Handy, Bestandswert mit Verlauf. Neu: Bestandsvorschläge aus dem Verbrauch, mit Saison und Trend.</p>",
+   "<p class=\"module-desc\">Batch, serial number and best-before date with first-expiry picking, several units per article, stocktaking at the desk and on the phone, stock value over time. New: stock-level suggestions from consumption, with season and trend.</p>"
+  ],
+  [
+   "<span class=\"module-status dev\">◎ Pilot · Freischaltung auf Anfrage</span>",
+   "<span class=\"module-status dev\">◎ Pilot · activation on request</span>"
+  ],
+  [
+   "<p class=\"module-desc\">Belegeingang per Mail oder Upload: LENA erkennt Belegart, Partner und Positionen und merkt sich die Artikelnummern Ihrer Kunden. Chat und Spracheingabe auf Deutsch. Zeichnungsanalyse im Pilot.</p>",
+   "<p class=\"module-desc\">Document intake by e-mail or upload: LENA recognises document type, partner and line items and remembers your customers’ article numbers. Chat and voice input. Drawing analysis as a pilot.</p>"
+  ],
+  [
+   "<p class=\"module-desc\">Kostenkalkulation aus Arbeitsschritten, Konstruktionsprojekte und Prozessmanager laufen im Pilot. Live und einzeln buchbar: der 3D-Viewer für STEP, STL, OBJ und GLB direkt im Browser.</p>",
+   "<p class=\"module-desc\">Costing from work steps, design projects and the process manager run as a pilot. Live and bookable on its own: the 3D viewer for STEP, STL, OBJ and GLB right in the browser.</p>"
+  ],
+  [
+   "<span class=\"module-status dev\">◎ Pilot · 3D-Viewer live</span>",
+   "<span class=\"module-status dev\">◎ Pilot · 3D viewer live</span>"
+  ],
+  [
+   "<div class=\"module-name\">Finanzen & E-Rechnung</div>",
+   "<div class=\"module-name\">Finance & e-invoicing</div>"
+  ],
+  [
+   "<p class=\"module-desc\">DATEV-Export, Kontoauszüge einlesen und Zahlungen zuordnen, Freigabe von Eingangsrechnungen mit Stempel, Archiv nach GoBD. E-Rechnung (XRechnung) erstellen, prüfen und versenden — als Erweiterung für 19 €.</p>",
+   "<p class=\"module-desc\">DATEV export, bank statement import and payment matching, approval of supplier invoices with a stamp, GoBD-compliant archive. Create, validate and send e-invoices (XRechnung) — as an extension for 19 €.</p>"
+  ],
+  [
+   "<div class=\"module-name\">Plattform, Mobil & Sicherheit</div>",
+   "<div class=\"module-name\">Platform, mobile & security</div>"
+  ],
+  [
+   "<p class=\"module-desc\">Doppelt gesicherter Login und Rechte je Rolle. Im Browser auf Handy und Tablet, ohne App Store. Oberfläche auf Deutsch, Englisch und Polnisch; jede Neuerung erscheint im Fenster „Neu in dieser Version“.</p>",
+   "<p class=\"module-desc\">Two-factor login and role-based permissions. In the browser on phone and tablet, no app store. Interface in German, English and Polish; every change shows up in the “What’s new” window.</p>"
+  ],
+  [
+   "<li>→ Lieferscheine mit Versandmenü: Etiketten, Packliste, Gefahrgut</li>\n              <li>→ Steuerart je Kunde: Inland, EU, Drittland, § 13b</li>\n              <li>→ Vorkasse-, Anzahlungs- und Schlussrechnung</li>",
+   "<li>→ Delivery notes with shipping menu: labels, packing list, dangerous goods</li>\n              <li>→ Tax treatment per customer: domestic, EU, non-EU, reverse charge</li>\n              <li>→ Prepayment, down-payment and final invoices</li>"
+  ],
+  [
+   "<li>→ 3-Wege-Abgleich: Bestellung — Lieferung — Rechnung</li>\n              <li>→ Bestellung in Gebinden, Wareneingangsrückstand je Position</li>",
+   "<li>→ 3-way match: order — delivery — invoice</li>\n              <li>→ Orders in packs, goods-receipt backlog per line</li>"
+  ],
+  [
+   "<li>→ Lager-Dashboard, Buchungsjournal, Inventur (auch am Handy)</li>\n              <li>→ Bestandsvorschläge mit Saison und Trend</li>",
+   "<li>→ Inventory dashboard, posting journal, stocktaking (also on the phone)</li>\n              <li>→ Stock-level suggestions with season and trend</li>"
+  ],
+  [
+   "<div style=\"font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:8px;\">Produktion (Pilot)</div>",
+   "<div style=\"font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:8px;\">Production (pilot)</div>"
+  ],
+  [
+   "<li>→ Feedback direkt aus der Anwendung</li>",
+   "<li>→ Feedback straight from the application</li>"
+  ],
+  [
+   "<li>→ Kostenkalkulation direkt aus Arbeitsschritten (Pilot)</li>",
+   "<li>→ Costing directly from work steps (pilot)</li>"
+  ],
+  [
+   "<li>→ Konstruktions-Projekte mit Meilensteinen (Pilot)</li>",
+   "<li>→ Design projects with milestones (pilot)</li>"
+  ],
+  [
+   "<li>→ Programm-Manager mit Baugruppen-Stücklisten (EBOM)</li>",
+   "<li>→ Programme manager with engineering BOMs (EBOM)</li>"
+  ],
+  [
+   "<li>→ Zeichnungs-Analyse: Maße, Toleranzen, Material (Pilot)</li>",
+   "<li>→ Drawing analysis: dimensions, tolerances, material (pilot)</li>"
+  ],
+  [
+   "<li>→ Programm-Manager inklusive; Kostenkalkulation, Prozessmanager und Zeichnungsanalyse im Pilot</li>",
+   "<li>→ Programme manager included; costing, process manager and drawing analysis as a pilot</li>"
+  ],
+  [
+   "<h2 class=\"sec-title dark\">Von der Demo<br><em>zum Start.</em></h2>",
+   "<h2 class=\"sec-title dark\">From the demo<br><em>to go-live.</em></h2>"
+  ],
+  [
+   "<span class=\"step-n\">Schritt 1</span>",
+   "<span class=\"step-n\">Step 1</span>"
+  ],
+  [
+   "<span class=\"step-n\">Schritt 2</span>",
+   "<span class=\"step-n\">Step 2</span>"
+  ],
+  [
+   "<span class=\"step-n\">Schritt 3</span>",
+   "<span class=\"step-n\">Step 3</span>"
+  ],
+  [
+   "<span class=\"step-n\">Schritt 4</span>",
+   "<span class=\"step-n\">Step 4</span>"
+  ],
+  [
+   "<p class=\"step-desc\">30 Minuten. Keine Präsentation. Wir zeigen Kiron live — an Ihren eigenen Belegen. Direkt mit den Gründern.</p>",
+   "<p class=\"step-desc\">30 minutes. No slides. We show Kiron live — with your own documents. Directly with the founders.</p>"
+  ],
+  [
+   "<div class=\"step-title\">Testphase & Stammdaten</div>",
+   "<div class=\"step-title\">Trial & master data</div>"
+  ],
+  [
+   "<p class=\"step-desc\">30 Tage mit dem gewählten Paket. Artikel und Kontakte übernehmen wir aus Ihren Listen. Kein IT-Dienstleister notwendig.</p>",
+   "<p class=\"step-desc\">30 days with the package you chose. We take over articles and contacts from your lists. No IT service provider needed.</p>"
+  ],
+  [
+   "<div class=\"step-title\">Start mit Begleitung</div>",
+   "<div class=\"step-title\">Guided start</div>"
+  ],
+  [
+   "<p class=\"step-desc\">Die ersten Belege laufen gemeinsam über Kiron. Ihre Mitarbeiter bekommen eine Einweisung am Arbeitsplatz.</p>",
+   "<p class=\"step-desc\">The first documents run through Kiron together with us. Your staff get a briefing at their workplace.</p>"
+  ],
+  [
+   "<div class=\"step-title\">Laufender Betrieb</div>",
+   "<div class=\"step-title\">Day-to-day operation</div>"
+  ],
+  [
+   "<p class=\"step-desc\">Alle Vorgänge in Kiron. Der Stapel auf dem Schreibtisch ist weg. Neue Funktionen kommen per Update, ohne Installation.</p>",
+   "<p class=\"step-desc\">Every process in Kiron. The pile on the desk is gone. New features arrive as updates, with nothing to install.</p>"
+  ],
+  [
+   "<span class=\"sec-lbl\">Der Anspruch</span>",
+   "<span class=\"sec-lbl\">Our promise</span>"
+  ],
+  [
+   "<div class=\"proof-stat hi\"><span class=\"proof-val\">1</span><span class=\"proof-lbl\">Belegkette</span><div class=\"proof-sub\">vom Angebot bis DATEV</div></div>",
+   "<div class=\"proof-stat hi\"><span class=\"proof-val\">1</span><span class=\"proof-lbl\">Document chain</span><div class=\"proof-sub\">from quote to DATEV</div></div>"
+  ],
+  [
+   "<div class=\"proof-stat\"><span class=\"proof-val\">4</span><span class=\"proof-lbl\">Erweiterungen</span><div class=\"proof-sub\">heute einzeln buchbar</div></div>",
+   "<div class=\"proof-stat\"><span class=\"proof-val\">4</span><span class=\"proof-lbl\">Extensions</span><div class=\"proof-sub\">bookable on their own today</div></div>"
+  ],
+  [
+   "<div class=\"proof-stat hi\"><span class=\"proof-val\">3</span><span class=\"proof-lbl\">Sprachen</span><div class=\"proof-sub\">Deutsch, Englisch, Polnisch</div></div>",
+   "<div class=\"proof-stat hi\"><span class=\"proof-val\">3</span><span class=\"proof-lbl\">Languages</span><div class=\"proof-sub\">German, English, Polish</div></div>"
+  ],
+  [
+   "<td class=\"c-ok\">wenige Wochen</td>",
+   "<td class=\"c-ok\">a few weeks</td>"
+  ],
+  [
+   "<td class=\"c-mid\">◎ QR-Jobcards, im Pilot</td>",
+   "<td class=\"c-mid\">◎ QR job cards, pilot</td>"
+  ],
+  [
+   "<td class=\"c-ok\">✔ Einweisung am Arbeitsplatz</td>",
+   "<td class=\"c-ok\">✔ Briefing at the workplace</td>"
+  ],
+  [
+   "<li class=\"strong\">Produktion: Jobmanager, Kapazitätsplanung, Shopfloor (Pilot)</li>",
+   "<li class=\"strong\">Production: job manager, capacity planning, shop floor (pilot)</li>"
+  ],
+  [
+   "<li>Nachkalkulation: Plan vs. Ist (Pilot)</li>",
+   "<li>Post-costing: plan vs. actual (pilot)</li>"
+  ],
+  [
+   "<li class=\"strong\">Programm-Manager und 3D-Modell-Viewer</li>",
+   "<li class=\"strong\">Programme manager and 3D model viewer</li>"
+  ],
+  [
+   "<li>LENA: Dokument-Trainer, Zeichnungs-Analyse (Pilot)</li>",
+   "<li>LENA: document trainer, drawing analysis (pilot)</li>"
+  ],
+  [
+   "<li class=\"strong\">Kostenkalkulation und Prozessmanager im Pilot inklusive</li>",
+   "<li class=\"strong\">Costing and process manager included as a pilot</li>"
+  ],
+  [
+   "<p class=\"faq-a\">Wenige Wochen statt Monate. Wie schnell es geht, hängt vor allem davon ab, wie Ihre Stammdaten vorliegen — Artikel und Kontakte übernehmen wir aus Ihren Listen. Kein Berater. Kein Projekt. Keine IT-Abteilung.</p>",
+   "<p class=\"faq-a\">A few weeks instead of months. How fast depends mostly on the state of your master data — we take over articles and contacts from your lists. No consultant. No project. No IT department.</p>"
+  ],
+  [
+   "<p class=\"faq-a\">Extensions sind Branchenmodule und Feature-Erweiterungen auf derselben Datenbasis. Heute einzeln buchbar sind Hausverwaltung, Projekte &amp; Programm-Manager, 3D-Viewer und E-Rechnung — zum angegebenen Monatspreis, monatlich kündbar, 30 Tage kostenlos testbar. Weitere Erweiterungen wie KFZ-Werkstatt, Fuhrpark, Baumanager oder WhatsApp Vertrieb sind im Produkt vorhanden und werden im Pilot auf Anfrage freigeschaltet. Im Enterprise ist der Programm-Manager enthalten.</p>",
+   "<p class=\"faq-a\">Extensions are industry modules and feature add-ons on the same data base. Bookable on their own today: property management, projects &amp; programme manager, 3D viewer and e-invoicing — at the stated monthly price, cancellable monthly, free to test for 30 days. Further extensions such as car workshop, fleet, construction manager or WhatsApp sales exist in the product and are activated as a pilot on request. The programme manager is included in Enterprise.</p>"
+  ],
+  [
+   "<p class=\"lead light-lead\">Wählen Sie die Erweiterungen, die zu Ihren Prozessen passen. Alle arbeiten auf derselben Datenbasis — Ihrem Kiron-ERP. Jede Kachel zeigt, ob eine Erweiterung heute buchbar ist, im Pilot läuft oder noch in Planung ist.</p>",
+   "<p class=\"lead light-lead\">Choose the extensions that fit your processes. They all work on the same data — your Kiron ERP. Each tile shows whether an extension is bookable today, running as a pilot or still being planned.</p>"
+  ],
+  [
+   "<div class=\"ext-group\">Heute buchbar · einzeln zubuchbar, monatlich kündbar</div>",
+   "<div class=\"ext-group\">Bookable today · add individually, cancel monthly</div>"
+  ],
+  [
+   "<div class=\"ext-group\">Pilot · im Produkt vorhanden, Freischaltung auf Anfrage</div>",
+   "<div class=\"ext-group\">Pilot · in the product, activation on request</div>"
+  ],
+  [
+   "<div class=\"ext-group\">In Planung · noch nicht verfügbar</div>",
+   "<div class=\"ext-group\">Planned · not yet available</div>"
+  ],
+  [
+   "<p class=\"module-desc\">Objekte und Einheiten, Mietverträge mit digitaler Unterschrift, Übergabe und Wohnungsgeberbescheinigung als PDF. Läuft produktiv bei Kunden.</p>",
+   "<p class=\"module-desc\">Properties and units, rental contracts with digital signature, handover and landlord certificate as PDF. In productive use with customers.</p>"
+  ],
+  [
+   "<div class=\"module-name\">Projekte & Programm-Manager</div>",
+   "<div class=\"module-name\">Projects & programme manager</div>"
+  ],
+  [
+   "<p class=\"module-desc\">Programme, Baustände, Baugruppen-Stücklisten (EBOM) und Kanban-Boards für produzierende Teams.</p>",
+   "<p class=\"module-desc\">Programmes, build states, engineering BOMs (EBOM) and Kanban boards for manufacturing teams.</p>"
+  ],
+  [
+   "<div class=\"module-name\">3D-Daten & Viewer</div>",
+   "<div class=\"module-name\">3D data & viewer</div>"
+  ],
+  [
+   "<p class=\"module-desc\">STEP, STL, OBJ und GLB direkt im Browser ansehen, mit Baugruppenbaum, am Artikel abgelegt.</p>",
+   "<p class=\"module-desc\">View STEP, STL, OBJ and GLB right in the browser, with assembly tree, stored on the article.</p>"
+  ],
+  [
+   "<div class=\"module-name\">E-Rechnung</div>",
+   "<div class=\"module-name\">E-invoicing</div>"
+  ],
+  [
+   "<p class=\"module-desc\">XRechnung aus der normalen Rechnung erzeugen, prüfen und versenden. Prüfbericht und Versandnachweis bleiben an der Rechnung.</p>",
+   "<p class=\"module-desc\">Create, validate and send an XRechnung from the normal invoice. Validation report and proof of dispatch stay with the invoice.</p>"
+  ],
+  [
+   "<span class=\"module-status live\">● 59 €/mo · buchbar</span>",
+   "<span class=\"module-status live\">● 59 €/mo · bookable</span>"
+  ],
+  [
+   "<span class=\"module-status live\">● 39 €/mo · im Enterprise inkl.</span>",
+   "<span class=\"module-status live\">● 39 €/mo · included in Enterprise</span>"
+  ],
+  [
+   "<span class=\"module-status live\">● 29 €/mo · buchbar</span>",
+   "<span class=\"module-status live\">● 29 €/mo · bookable</span>"
+  ],
+  [
+   "<span class=\"module-status live\">● 19 €/mo · buchbar</span>",
+   "<span class=\"module-status live\">● 19 €/mo · bookable</span>"
+  ],
+  [
+   "<div class=\"module-name\">Mieterportal</div>",
+   "<div class=\"module-name\">Tenant portal</div>"
+  ],
+  [
+   "<p class=\"module-desc\">Eigener Zugang für Mieter: Vertrag einsehen und unterschreiben, Unterlagen abrufen, Anliegen und Nachweise einreichen.</p>",
+   "<p class=\"module-desc\">Own access for tenants: view and sign the contract, download documents, submit requests and proofs.</p>"
+  ],
+  [
+   "<div class=\"module-name\">Lieferantenportal</div>",
+   "<div class=\"module-name\">Supplier portal</div>"
+  ],
+  [
+   "<p class=\"module-desc\">Lieferanten beantworten Anfragen, geben Preise ab und tauschen Dokumente aus — im eigenen Zugang, mit Klärungen und Gegenzeichnung.</p>",
+   "<p class=\"module-desc\">Suppliers answer requests, submit prices and exchange documents — in their own access, with clarifications and countersigning.</p>"
+  ],
+  [
+   "<div class=\"module-name\">Kundenportal</div>",
+   "<div class=\"module-name\">Customer portal</div>"
+  ],
+  [
+   "<p class=\"module-desc\">Ihre Kunden sehen Angebote, Aufträge und Rechnungen im eigenen Zugang.</p>",
+   "<p class=\"module-desc\">Your customers see quotes, orders and invoices in their own access.</p>"
+  ],
+  [
+   "<p class=\"module-desc\">Interessenten, Verkaufschancen im Funnel und Wiedervorlagen — am selben Kontakt wie Angebot und Rechnung.</p>",
+   "<p class=\"module-desc\">Prospects, opportunities in a funnel and follow-ups — on the same contact as quote and invoice.</p>"
+  ],
+  [
+   "<div class=\"module-name\">Baumanager & Baustellendoku</div>",
+   "<div class=\"module-name\">Construction manager & site log</div>"
+  ],
+  [
+   "<div class=\"module-name\">Restrukturierung</div>",
+   "<div class=\"module-name\">Restructuring</div>"
+  ],
+  [
+   "<p style=\"color:var(--muted);font-size:13px;margin-top:24px;text-align:center;\">Buchbare Extensions: einzeln zubuchbar · monatlich kündbar · 30 Tage kostenlos testen · alle Preise inkl. MwSt.</p>",
+   "<p style=\"color:var(--muted);font-size:13px;margin-top:24px;text-align:center;\">Bookable extensions: add individually · cancel monthly · 30-day free trial · all prices incl. VAT</p>"
+  ],
+  [
+   "<span class=\"module-status dev\">◎ Pilot · auf Anfrage</span>",
+   "<span class=\"module-status dev\">◎ Pilot · on request</span>",
+   12
+  ],
+  [
+   "<span class=\"module-status plan\">○ In Planung</span>",
+   "<span class=\"module-status plan\">○ Planned</span>",
+   5
+  ],
+  [
+   "<title>Kiron — kiron.tech — Das ERP für die, die wirklich produzieren</title>",
+   "<title>Kiron — kiron.tech — The ERP for the people who actually produce</title>"
   ],
   [
    "<a href=\"#solution\" class=\"nav-link\">Produkt</a>",
@@ -35,18 +418,6 @@
    "      The ERP for<br>the people who<br><em>actually produce.</em>"
   ],
   [
-   "Kiron digitalisiert Ihren Shopfloor — ohne Enterprise-ERP-Overhead,",
-   "Kiron digitises your shop floor — no enterprise ERP overhead,"
-  ],
-  [
-   "ohne Berater, ohne 6-monatiges Implementierungsprojekt.",
-   "no consultants, no six-month implementation project."
-  ],
-  [
-   "In einem Tag einsatzbereit.",
-   "Ready to use in one day."
-  ],
-  [
    "Demo anfragen — kostenlos",
    "Request a demo — free of charge",
    2
@@ -54,18 +425,6 @@
   [
    "<a href=\"#solution\" class=\"btn-ghost\">Produkt ansehen</a>",
    "<a href=\"#solution\" class=\"btn-ghost\">See the product</a>"
-  ],
-  [
-   "<span class=\"hstat-val\">1 Tag</span>",
-   "<span class=\"hstat-val\">1 day</span>"
-  ],
-  [
-   "<span class=\"hstat-lbl\">bis zur ersten Jobkarte</span>",
-   "<span class=\"hstat-lbl\">to the first job card</span>"
-  ],
-  [
-   "<span class=\"hstat-lbl\">Verwaltung pro Woche</span>",
-   "<span class=\"hstat-lbl\">less admin per week</span>"
   ],
   [
    "<span class=\"hstat-val\">ab 199 €</span>",
@@ -92,21 +451,6 @@
    "      Hosted in Germany\n"
   ],
   [
-   "<span class=\"ticker-item\">Shopfloor Manager</span>",
-   "<span class=\"ticker-item\">Shop floor manager</span>",
-   2
-  ],
-  [
-   "<span class=\"ticker-item\">Jobmanager</span>",
-   "<span class=\"ticker-item\">Job manager</span>",
-   2
-  ],
-  [
-   "<span class=\"ticker-item\">Angebote & Kalkulation</span>",
-   "<span class=\"ticker-item\">Quotes & costing</span>",
-   2
-  ],
-  [
    "<span class=\"ticker-item\">Finanzen & DATEV</span>",
    "<span class=\"ticker-item\">Finance & DATEV</span>",
    2
@@ -114,16 +458,6 @@
   [
    "<span class=\"ticker-item\">LENA KI-Assistent</span>",
    "<span class=\"ticker-item\">LENA AI assistant</span>",
-   2
-  ],
-  [
-   "<span class=\"ticker-item\">BOM & Stücklisten</span>",
-   "<span class=\"ticker-item\">BOM & bills of materials</span>",
-   2
-  ],
-  [
-   "<span class=\"ticker-item\">In einem Tag live</span>",
-   "<span class=\"ticker-item\">Live in one day</span>",
    2
   ],
   [
@@ -137,10 +471,6 @@
   [
    "<p class=\"lead\">Zehntausende produzierende KMUs in Deutschland steuern Shopfloor, Aufträge und Lager mit Excel, WhatsApp und Papier. Das muss nicht so sein.</p>",
    "<p class=\"lead\">Tens of thousands of manufacturing SMEs in Germany run their shop floor, orders and inventory on Excel, WhatsApp and paper. It does not have to be that way.</p>"
-  ],
-  [
-   "<p>Enterprise-ERP-Anbieter sind für Ihren Betrieb zu komplex, zu teuer und zu starr. Bestehende Mittelstandslösungen wie Etablierter ERP-Anbieter oder Klassische ERP-Lösung sind veraltet und nicht auf moderne Fertigungsprozesse ausgelegt.</p>",
-   "<p>Enterprise ERP vendors are too complex, too expensive and too rigid for your operation. Existing mid-market solutions such as Established ERP vendor or Classic ERP solution are dated and were never designed for modern manufacturing processes.</p>"
   ],
   [
    "<p>Kiron schließt diese Lücke — gegründet von Florian Wagner und Sebastian Schmoll, die das Problem aus der eigenen Fertigung kennen.</p>",
@@ -175,20 +505,12 @@
    "alt=\"Manufacturing shop floor\""
   ],
   [
-   "<span class=\"problem-badge-lbl\">Verwaltung/Woche</span>",
-   "<span class=\"problem-badge-lbl\">Admin/week</span>"
-  ],
-  [
    "<span class=\"sec-lbl\">Das Produkt</span>",
    "<span class=\"sec-lbl\">The product</span>"
   ],
   [
    "<h2 class=\"sec-title light\">Was Kiron<br><em>kann.</em></h2>",
    "<h2 class=\"sec-title light\">What Kiron<br><em>does.</em></h2>"
-  ],
-  [
-   "<p class=\"lead light-lead\">Vom Angebot bis zur Nachkalkulation. Neun Module, vollständig integriert — kein Modul-Dschungel, keine Insellösungen.</p>",
-   "<p class=\"lead light-lead\">From quote to post-costing. Nine modules, fully integrated — no module jungle, no isolated systems.</p>"
   ],
   [
    "<div class=\"module-name\">Stammdaten & Dokumente</div>",
@@ -203,24 +525,12 @@
    "<div class=\"module-name\">Sales & orders</div>"
   ],
   [
-   "<p class=\"module-desc\">Angebote mit Staffelpreisen, Status-Tracking bis zur Auftragsbestätigung — ein Klick. Rechnungen mit automatischem Mahnwesen, Lieferscheine mit Carrier-Labels (DHL, DPD, UPS). DATEV-Export.</p>",
-   "<p class=\"module-desc\">Quotes with volume pricing, status tracking through to order confirmation — one click. Invoices with automatic dunning, delivery notes with carrier labels (DHL, DPD, UPS). DATEV export.</p>"
-  ],
-  [
    "<div class=\"module-name\">Einkauf & Beschaffung</div>",
    "<div class=\"module-name\">Purchasing & procurement</div>"
   ],
   [
-   "<p class=\"module-desc\">Bestellanforderungen auch mobil mit Foto, Lieferantenbestellungen mit Preisvergleich, Wareneingang mit Zertifikat-Upload. Automatischer 3-Wege-Abgleich: Bestellung — Lieferschein — Rechnung. Keine bösen Überraschungen.</p>",
-   "<p class=\"module-desc\">Purchase requisitions on mobile with a photo, supplier orders with price comparison, goods receipt with certificate upload. Automatic three-way match: purchase order — delivery note — invoice. No nasty surprises.</p>"
-  ],
-  [
    "<div class=\"module-name\">Lager & Inventur</div>",
    "<div class=\"module-name\">Inventory & stocktaking</div>"
-  ],
-  [
-   "<p class=\"module-desc\">Dashboard mit Beständen und Lagerwert-KPIs, revisionssicheres Buchungsjournal, Inventur mit mobiler Zählung. Ab Professional: Touch-Terminal (auch offline), Chargen-QS, Ablaufdaten-Überwachung mit automatischer Entnahmereihenfolge.</p>",
-   "<p class=\"module-desc\">Dashboard with stock levels and inventory value KPIs, audit-proof posting journal, stocktaking with mobile counting. From Professional: touch terminal (works offline too), batch quality control, expiry date monitoring with automatic picking order.</p>"
   ],
   [
    "<div class=\"module-name\">Produktion & Shopfloor</div>",
@@ -235,26 +545,6 @@
    "<div class=\"module-name\">LENA — AI assistant</div>"
   ],
   [
-   "<p class=\"module-desc\">Chat und Spracheingabe auf Deutsch — LENA kennt Ihre Aufträge, Bestände und Lieferanten. Ab Professional: Mail-Klassifikation, Kassenzettel-OCR, Alerts. Ab Enterprise: Zeichnungs-Analyse und Dokument-Trainer.</p>",
-   "<p class=\"module-desc\">Chat and voice input in plain language — LENA knows your orders, stock and suppliers. From Professional: mail classification, receipt OCR, alerts. From Enterprise: drawing analysis and document trainer.</p>"
-  ],
-  [
-   "<div class=\"module-name\">Engineering</div>\n        <p class=\"module-desc\">Kostenkalkulation direkt aus Ihren Arbeitsschritten. 3D-Modell-Viewer (STEP, STL, OBJ, GLB) direkt im Browser. Konstruktions-Projekte mit Meilensteinen und Teamzuweisungen.</p>",
-   "<div class=\"module-name\">Engineering</div>\n        <p class=\"module-desc\">Cost calculation straight from your work steps. 3D model viewer (STEP, STL, OBJ, GLB) right in the browser. Design projects with milestones and team assignments.</p>"
-  ],
-  [
-   "<p class=\"module-desc\">Ihr ERP auf dem Smartphone — einfach im Browser öffnen, kein App Store nötig. Wichtige Kennzahlen, Schnellzugriffe, mobiles Lagerterminal mit Scanner — funktioniert auch ohne Internet. Bestellanforderung unterwegs: Foto machen, Menge eingeben, fertig.</p>",
-   "<p class=\"module-desc\">Your ERP on a smartphone — just open it in the browser, no app store needed. Key figures, quick actions, mobile warehouse terminal with scanner — works without an internet connection too. Purchase requisition on the go: take a photo, enter the quantity, done.</p>"
-  ],
-  [
-   "<div class=\"module-name\">Sicherheit & Administration</div>",
-   "<div class=\"module-name\">Security & administration</div>"
-  ],
-  [
-   "<p class=\"module-desc\">Doppelt gesicherter Login für alle Benutzer, Rechtesystem das steuert wer was sehen und bearbeiten darf. Ab Professional: Feedback direkt aus der Anwendung, 17 automatische Systemprüfungen, sichere Anbindung externer Dienste.</p>",
-   "<p class=\"module-desc\">Two-factor login for every user, a permission system that controls who may see and edit what. From Professional: feedback straight from the application, 17 automatic system checks, secure connection of external services.</p>"
-  ],
-  [
    "<span class=\"module-status live\">● Ab Starter (Basis) · Professional (Voll)</span>",
    "<span class=\"module-status live\">● From Starter (basic) · Professional (full)</span>",
    2
@@ -267,14 +557,6 @@
    "<span class=\"module-status live\">● Ab Starter</span>",
    "<span class=\"module-status live\">● From Starter</span>",
    4
-  ],
-  [
-   "<span class=\"module-status live\">● Ab Professional</span>",
-   "<span class=\"module-status live\">● From Professional</span>"
-  ],
-  [
-   "<span class=\"module-status live\">● Ab Enterprise</span>",
-   "<span class=\"module-status live\">● From Enterprise</span>"
   ],
   [
    "Vollständige Feature-Liste anzeigen ↓",
@@ -334,10 +616,6 @@
    "<li>→ Orders with automatic requirements planning</li>"
   ],
   [
-   "<li>→ Lieferscheine mit Carrier-Labels (DHL, DPD, UPS)</li>",
-   "<li>→ Delivery notes with carrier labels (DHL, DPD, UPS)</li>"
-  ],
-  [
    "<li>→ Rechnungen & automatisches Mahnwesen</li>",
    "<li>→ Invoices & automatic dunning</li>"
   ],
@@ -366,16 +644,8 @@
    "<li>→ Goods receipt with certificate upload</li>"
   ],
   [
-   "<li>→ 3-Wege-Abgleich: Bestellung — Lieferung — Rechnung</li>",
-   "<li>→ Three-way match: order — delivery — invoice</li>"
-  ],
-  [
    ">Lager, KI & Sicherheit</div>",
    ">Inventory, AI & security</div>"
-  ],
-  [
-   "<li>→ Lager-Dashboard, Buchungsjournal, Inventur</li>",
-   "<li>→ Inventory dashboard, posting journal, stocktaking</li>"
   ],
   [
    "<li>→ LENA Chat + Spracheingabe (2.500 Credits)</li>",
@@ -388,10 +658,6 @@
   [
    "<li>→ Doppelt gesicherter Login + Rechteverwaltung</li>",
    "<li>→ Two-factor login + permission management</li>"
-  ],
-  [
-   ">Produktion</div>",
-   ">Production</div>"
   ],
   [
    "<li>→ Produktions-Dashboard mit Echtzeit-KPIs</li>",
@@ -470,32 +736,12 @@
    "<li>→ Purchase requisition, driver log, warehouse terminal — all mobile</li>"
   ],
   [
-   "<li>→ Feedback-System, 17 automatische Systemprüfungen</li>",
-   "<li>→ Feedback system, 17 automatic system checks</li>"
-  ],
-  [
-   "<li>→ Kostenkalkulation direkt aus Arbeitsschritten</li>",
-   "<li>→ Cost calculation straight from work steps</li>"
-  ],
-  [
    "<li>→ 3D-Modell-Viewer (STEP, STL, OBJ, GLB)</li>",
    "<li>→ 3D model viewer (STEP, STL, OBJ, GLB)</li>"
   ],
   [
-   "<li>→ Konstruktions-Projekte mit Meilensteinen</li>",
-   "<li>→ Design projects with milestones</li>"
-  ],
-  [
-   "<li>→ Engineering-Views für Konstrukteure</li>",
-   "<li>→ Engineering views for design engineers</li>"
-  ],
-  [
    ">LENA Premium & Extras</div>",
    ">LENA Premium & extras</div>"
-  ],
-  [
-   "<li>→ Zeichnungs-Analyse (Maße, Toleranzen, Material)</li>",
-   "<li>→ Drawing analysis (dimensions, tolerances, material)</li>"
   ],
   [
    "<li>→ Dokument-Trainer für eigene Dokumenttypen</li>",
@@ -504,10 +750,6 @@
   [
    "<li>→ 60.000 KI-Credits/Monat</li>",
    "<li>→ 60,000 AI credits/month</li>"
-  ],
-  [
-   "<li>→ Kostenkalkulation, Programm-Manager, API-Zugang, 7S-Produktion, Prozessmanager &amp; Drawing-Intelligence inklusive</li>",
-   "<li>→ Cost calculation, programme manager, API access, 7S Production, Process Manager &amp; Drawing Intelligence included</li>"
   ],
   [
    "<li>→ Dediziertes Onboarding + 2 Trainings/Jahr</li>",
@@ -522,56 +764,8 @@
    "<span class=\"sec-lbl\">Onboarding</span>"
   ],
   [
-   "<h2 class=\"sec-title dark\">Von der Demo zum<br><em>Vollbetrieb in 8 Tagen.</em></h2>",
-   "<h2 class=\"sec-title dark\">From demo to<br><em>full operation in 8 days.</em></h2>"
-  ],
-  [
-   "<span class=\"step-n\">Tag 1</span>",
-   "<span class=\"step-n\">Day 1</span>"
-  ],
-  [
    "<div class=\"step-title\">Live-Demo</div>",
    "<div class=\"step-title\">Live demo</div>"
-  ],
-  [
-   "<p class=\"step-desc\">30 Minuten. Keine Präsentation. Wir zeigen Kiron live — an Beispielen aus Ihrer Branche. Direkt mit den Gründern.</p>",
-   "<p class=\"step-desc\">30 minutes. No slide deck. We show Kiron live, using examples from your industry. Straight with the founders.</p>"
-  ],
-  [
-   "<span class=\"step-n\">Tag 2–3</span>",
-   "<span class=\"step-n\">Days 2–3</span>"
-  ],
-  [
-   "<div class=\"step-title\">Account einrichten</div>",
-   "<div class=\"step-title\">Set up the account</div>"
-  ],
-  [
-   "<p class=\"step-desc\">Artikel, Maschinen, Mitarbeiter anlegen. Das machen Sie selbst — dauert 2 Stunden. Kein IT-Dienstleister notwendig.</p>",
-   "<p class=\"step-desc\">Create items, machines and staff. You do this yourself — it takes two hours. No IT service provider needed.</p>"
-  ],
-  [
-   "<span class=\"step-n\">Tag 4–7</span>",
-   "<span class=\"step-n\">Days 4–7</span>"
-  ],
-  [
-   "<div class=\"step-title\">Pilotphase</div>",
-   "<div class=\"step-title\">Pilot phase</div>"
-  ],
-  [
-   "<p class=\"step-desc\">Erste Aufträge laufen über Kiron. Werker bekommen eine Stunde Einführung. Tablets in der Halle, QR-Codes gedruckt.</p>",
-   "<p class=\"step-desc\">The first orders run through Kiron. Operators get a one-hour introduction. Tablets on the floor, QR codes printed.</p>"
-  ],
-  [
-   "<span class=\"step-n\">Tag 8</span>",
-   "<span class=\"step-n\">Day 8</span>"
-  ],
-  [
-   "<div class=\"step-title\">Vollbetrieb</div>",
-   "<div class=\"step-title\">Full operation</div>"
-  ],
-  [
-   "<p class=\"step-desc\">Alle Aufträge in Kiron. Der Stapel auf dem Schreibtisch ist weg. Der Meister ruft nicht mehr an. Sie sind informiert.</p>",
-   "<p class=\"step-desc\">Every order is in Kiron. The pile on your desk is gone. The shop floor supervisor stops calling. You already know.</p>"
   ],
   [
    "<span class=\"sec-lbl\">Ihr KI-Assistent</span>",
@@ -600,10 +794,6 @@
   [
    "<strong style=\"color:var(--ink);\">LENA ist keine Suchmaske.</strong> Sie ist die Kollegin, die Ihr gesamtes ERP kennt — jeden Auftrag, jede Rechnung, jeden Lagerbestand. Sie antwortet auf Deutsch, in ganzen Sätzen, und fragt nach, wenn etwas unklar ist.",
    "<strong style=\"color:var(--ink);\">LENA is not a search box.</strong> She is the colleague who knows your entire ERP — every order, every invoice, every stock level. She answers in plain language, in full sentences, and asks back when something is unclear."
-  ],
-  [
-   "Für Ihre Mitarbeiter bedeutet das: <strong style=\"color:var(--ink);\">Kassenzettel fotografieren</strong> statt abtippen. <strong style=\"color:var(--ink);\">Mails automatisch zuordnen</strong> statt weiterleiten. <strong style=\"color:var(--ink);\">Technische Zeichnungen hochladen</strong> und Maße automatisch erkennen lassen. Weniger Verwaltung, mehr Wertschöpfung.",
-   "For your staff that means: <strong style=\"color:var(--ink);\">photograph receipts</strong> instead of typing them up. <strong style=\"color:var(--ink);\">Match emails automatically</strong> instead of forwarding them. <strong style=\"color:var(--ink);\">Upload technical drawings</strong> and have the dimensions recognised automatically. Less admin, more value created."
   ],
   [
    "<span class=\"t-line\" style=\"color:var(--muted2);margin-bottom:8px;display:block;\">Sie:</span>",
@@ -650,24 +840,8 @@
    "display:block;\">Alerts</span>\n            <span style=\"font-size:11px;color:var(--muted);\">Warns you when it matters</span>"
   ],
   [
-   "<span class=\"sec-lbl\">Der Anspruch · Ihre ersten 90 Tage</span>",
-   "<span class=\"sec-lbl\">The claim · your first 90 days</span>"
-  ],
-  [
    "<h2 class=\"sec-title dark\">Wofür Kiron<br><em>gebaut ist.</em></h2>",
    "<h2 class=\"sec-title dark\">What Kiron<br><em>is built for.</em></h2>"
-  ],
-  [
-   "<span class=\"proof-val\">1 Tag</span><span class=\"proof-lbl\">Onboarding</span><div class=\"proof-sub\">Vollbetrieb ab Tag 8</div>",
-   "<span class=\"proof-val\">1 day</span><span class=\"proof-lbl\">Onboarding</span><div class=\"proof-sub\">Full operation from day 8</div>"
-  ],
-  [
-   "<span class=\"proof-lbl\">Module</span><div class=\"proof-sub\">vollständig integriert</div>",
-   "<span class=\"proof-lbl\">Modules</span><div class=\"proof-sub\">fully integrated</div>"
-  ],
-  [
-   "<span class=\"proof-lbl\">Systemprüfungen</span><div class=\"proof-sub\">laufen automatisch</div>",
-   "<span class=\"proof-lbl\">System checks</span><div class=\"proof-sub\">run automatically</div>"
   ],
   [
    "<span class=\"proof-lbl\">Datenhaltung</span>",
@@ -726,10 +900,6 @@
    "<td>Productive in</td>"
   ],
   [
-   "<td class=\"c-ok\">1 Woche</td>",
-   "<td class=\"c-ok\">1 week</td>"
-  ],
-  [
    "<td class=\"c-no\">6–12 Monate</td>",
    "<td class=\"c-no\">6–12 months</td>"
   ],
@@ -764,10 +934,6 @@
   [
    "<td>Bedienbar ohne Schulung</td>",
    "<td>Usable without training</td>"
-  ],
-  [
-   "<td class=\"c-ok\">✔ 1h Einweisung</td>",
-   "<td class=\"c-ok\">✔ 1h introduction</td>"
   ],
   [
    "<td class=\"c-no\">✗ Wochenlange Schulung</td>",
@@ -953,14 +1119,6 @@
    "<li class=\"strong\">Everything in Starter, plus:</li>"
   ],
   [
-   "<li class=\"strong\">Produktion: Jobmanager, Kapazitätsplanung, Shopfloor</li>",
-   "<li class=\"strong\">Production: job manager, capacity planning, shop floor</li>"
-  ],
-  [
-   "<li>Nachkalkulation (Plan vs. Ist)</li>",
-   "<li>Post-costing (planned vs. actual)</li>"
-  ],
-  [
    "<li>Lager erweitert: Terminal, Umlagerung, MHD, Chargen-QS</li>",
    "<li>Extended inventory: terminal, transfers, expiry dates, batch QC</li>"
   ],
@@ -989,20 +1147,8 @@
    "<li class=\"strong\">Everything in Professional, plus:</li>"
   ],
   [
-   "<li class=\"strong\">Engineering: Kostenkalkulation, 3D-Modell-Viewer</li>",
-   "<li class=\"strong\">Engineering: cost calculation, 3D model viewer</li>"
-  ],
-  [
-   "<li>LENA: Zeichnungs-Analyse, Dokument-Trainer</li>",
-   "<li>LENA: drawing analysis, document trainer</li>"
-  ],
-  [
    "<li>60.000 KI-Credits</li>",
    "<li>60,000 AI credits</li>"
-  ],
-  [
-   "<li class=\"strong\">Kostenkalkulation, Programm-Manager, API-Zugang, 7S-Produktion, Prozessmanager &amp; Drawing-Intelligence inklusive</li>",
-   "<li class=\"strong\">Cost calculation, programme manager, API access, 7S Production, Process Manager &amp; Drawing Intelligence included</li>"
   ],
   [
    "<li>Dediziertes Onboarding + 2 Trainings/Jahr</li>",
@@ -1027,14 +1173,6 @@
   [
    "<h2 class=\"sec-title light\">Ihr Kiron.<br><em>Ihre Branche.</em></h2>",
    "<h2 class=\"sec-title light\">Your Kiron.<br><em>Your industry.</em></h2>"
-  ],
-  [
-   "<p class=\"lead light-lead\">Wählen Sie die Erweiterungen, die zu Ihren Prozessen passen. Alle arbeiten auf derselben Datenbasis — Ihrem Kiron-ERP. Jede Extension ist einzeln zubuchbar, monatlich kündbar und 30 Tage kostenlos testbar.</p>",
-   "<p class=\"lead light-lead\">Pick the extensions that fit your processes. They all work on the same data — your Kiron ERP. Every extension can be added individually, cancelled monthly and tried free for 30 days.</p>"
-  ],
-  [
-   "<div class=\"module-name\">Baumanager</div>",
-   "<div class=\"module-name\">Construction Manager</div>"
   ],
   [
    "<p class=\"module-desc\">Gewerke-Kanban-Board, Handwerker-Pool, Mängelliste mit Foto-Upload, Abnahmeprotokolle und mobile Baustellen-Doku. Bestellungen direkt aus dem Ticket.</p>",
@@ -1067,10 +1205,6 @@
   [
    "<div class=\"module-name\">Hausverwaltung</div>",
    "<div class=\"module-name\">Property Management</div>"
-  ],
-  [
-   "<p class=\"module-desc\">Immobilien-Stammdaten, Mietverwaltung, Nebenkostenabrechnung, Wartungs-Tickets und automatisches Mahnwesen.</p>",
-   "<p class=\"module-desc\">Property master data, tenancy management, service charge statements, maintenance tickets and automatic dunning.</p>"
   ],
   [
    "<div class=\"module-name\">Konstruktionsbüro</div>",
@@ -1129,36 +1263,8 @@
    "<p class=\"module-desc\">Lean manufacturing to 7S for your production: shop floor area map, audit wizard, hazardous substance registry and an eight-week trend.</p>"
   ],
   [
-   "<div class=\"module-name\">Baustellendoku</div>",
-   "<div class=\"module-name\">Site Documentation</div>"
-  ],
-  [
-   "<p class=\"module-desc\">Mobile-First-Dokumentation für die Baustelle: Tagesberichte, Foto-Upload, Mängelliste, Abnahmeprotokolle, GPS-Tracking und Wetter-Log.</p>",
-   "<p class=\"module-desc\">Mobile-first documentation for the building site: daily reports, photo upload, defect list, handover records, GPS tracking and a weather log.</p>"
-  ],
-  [
-   "<div class=\"module-name\">Nexara Restrukturierung</div>",
-   "<div class=\"module-name\">Nexara Restructuring</div>"
-  ],
-  [
    "<p class=\"module-desc\">Restrukturierungsplanung mit KI-Unterstützung: Krisen-Uhr, Maßnahmen-Tracking, Finanzplan-Tabellen. LENA unterstützt als Berater-Assistentin. Für Sanierungsberater und Geschäftsführer.</p>",
    "<p class=\"module-desc\">Restructuring planning with AI support: crisis clock, measure tracking, financial plan tables. LENA assists as a consultant. For restructuring advisers and managing directors.</p>"
-  ],
-  [
-   "<span class=\"module-status live\" style=\"color:var(--greent);\">79 €/mo · Im Enterprise inkl.</span>",
-   "<span class=\"module-status live\" style=\"color:var(--greent);\">79 €/mo · included in Enterprise</span>"
-  ],
-  [
-   "<span class=\"module-status live\" style=\"color:var(--greent);\">39 €/mo · Im Enterprise inkl.</span>",
-   "<span class=\"module-status live\" style=\"color:var(--greent);\">39 €/mo · included in Enterprise</span>"
-  ],
-  [
-   "<span class=\"module-status live\" style=\"color:var(--greent);\">59 €/mo · Im Enterprise inkl.</span>",
-   "<span class=\"module-status live\" style=\"color:var(--greent);\">59 €/mo · included in Enterprise</span>"
-  ],
-  [
-   "Jede Extension einzeln zubuchbar · monatlich kündbar · 30 Tage kostenlos testen · alle Preise inkl. MwSt.</p>",
-   "Every extension can be added individually · cancellable monthly · 30-day free trial · all prices incl. VAT.</p>"
   ],
   [
    "<span class=\"sec-lbl\">Häufige Fragen</span>",
@@ -1173,16 +1279,8 @@
    "<div class=\"faq-q\">How long does the roll-out really take?</div>"
   ],
   [
-   "<p class=\"faq-a\">Ein Tag — das ist kein Marketing-Versprechen. Am Tag 1 legen Sie Ihre Maschinen, Mitarbeiter und Artikel an (2–3 Stunden). Am Tag 2 starten die ersten Aufträge. Am Tag 8 läuft der Vollbetrieb. Kein Berater. Kein Projekt. Keine IT-Abteilung.</p>",
-   "<p class=\"faq-a\">One day — and that is not a marketing promise. On day 1 you create your machines, staff and items (2–3 hours). On day 2 the first orders start. On day 8 you are in full operation. No consultant. No project. No IT department.</p>"
-  ],
-  [
    "<div class=\"faq-q\">Kann ich Kiron vorher kostenlos testen?</div>",
    "<div class=\"faq-q\">Can I try Kiron free of charge first?</div>"
-  ],
-  [
-   "<p class=\"faq-a\">Ja — 30 Tage lang, mit vollem Funktionsumfang und allen Modulen. Die Testphase endet automatisch: Sie müssen nicht kündigen, und solange Sie nicht selbst einen Plan buchen, entstehen keine Kosten. Auch jede Extension, die Sie noch nicht gebucht haben, können Sie 30 Tage kostenlos ausprobieren.</p>",
-   "<p class=\"faq-a\">Yes — for 30 days, with the full range of functions and all modules. The trial ends automatically: you do not have to cancel, and as long as you do not book a plan yourself, no costs arise. Any extension you have not booked yet can also be tried free for 30 days.</p>"
   ],
   [
    "<div class=\"faq-q\">Was passiert wenn ich kündige — bekomme ich meine Daten?</div>",
@@ -1205,10 +1303,6 @@
    "<div class=\"faq-q\">Which industries is Kiron suitable for?</div>"
   ],
   [
-   "<p class=\"faq-a\">Primär: Maschinenbau, Metallverarbeitung, Kunststoff, Sondermaschinenbau, Holz & Möbel. Grundregel: Wenn Sie Aufträge haben, Maschinen und Mitarbeiter — passt Kiron. Wenn Sie Serienfertigung mit 10.000 Einheiten täglich haben, sind Sie bei Enterprise-ERP besser aufgehoben.</p>",
-   "<p class=\"faq-a\">Primarily: mechanical engineering, metalworking, plastics, special-purpose machinery, wood & furniture. Rule of thumb: if you have orders, machines and staff, Kiron fits. If you run series production of 10,000 units a day, an enterprise ERP is the better place for you.</p>"
-  ],
-  [
    "<div class=\"faq-q\">Was kostet die Einführung zusätzlich?</div>",
    "<div class=\"faq-q\">What does the roll-out cost on top?</div>"
   ],
@@ -1221,16 +1315,8 @@
    "<div class=\"faq-q\">What is LENA and what does she cost?</div>"
   ],
   [
-   "<p class=\"faq-a\">LENA ist Ihr KI-Assistent — ab Starter inklusive mit 2.500 Credits/Monat für Chat und Spracheingabe. Im Professional kommen 15.000 Credits, Mail-Klassifikation und Kassenzettel-OCR dazu. Top-Up-Packs ab 320 € für 10.000 Credits jederzeit zubuchbar.</p>",
-   "<p class=\"faq-a\">LENA is your AI assistant — included from Starter with 2,500 credits a month for chat and voice input. Professional adds 15,000 credits, mail classification and receipt OCR. Top-up packs from 320 € for 10,000 credits can be added at any time.</p>"
-  ],
-  [
    "<div class=\"faq-q\">Was sind Extensions und wie funktionieren sie?</div>",
    "<div class=\"faq-q\">What are extensions and how do they work?</div>"
-  ],
-  [
-   "<p class=\"faq-a\">Extensions sind Branchenmodule (KFZ-Werkstatt, Spedition, Baumanager, Hausverwaltung, …) und Feature-Erweiterungen (WhatsApp Vertrieb, Gamification, Drawing-Intelligence, …). Sie werden einzeln zum angegebenen Monatspreis dazugebucht, laufen auf derselben Datenbasis und sind monatlich kündbar. Jede noch nicht gebuchte Extension können Sie 30 Tage kostenlos testen. Im Enterprise sind Kostenkalkulation, Programm-Manager, API-Zugang, 7S-Produktion, Prozessmanager und Drawing-Intelligence bereits enthalten.</p>",
-   "<p class=\"faq-a\">Extensions are industry modules (Vehicle Workshop, Freight Forwarding, Construction Manager, Property Management, …) and feature add-ons (WhatsApp Sales, Gamification, Drawing Intelligence, …). They are added individually at the monthly price shown, run on the same data and can be cancelled monthly. Any extension you have not booked yet can be tried free for 30 days. Enterprise already includes cost calculation, programme manager, API access, 7S Production, Process Manager and Drawing Intelligence.</p>"
   ],
   [
    "Ende der Geschichte · Anfang der Arbeit</div>",
@@ -1454,32 +1540,16 @@
    "    chip: 'Try it for 30 days',"
   ],
   [
-   "    answer: 'Sie testen Kiron <strong>30 Tage kostenlos</strong> — mit vollem Funktionsumfang und allen Modulen.<br><br>' +\n            'Die Testphase endet automatisch. Sie müssen nicht kündigen, und es werden keine Zahlungsdaten benötigt, ' +\n            'solange Sie nicht selbst einen Plan buchen. Auch jede noch nicht gebuchte Extension können Sie 30 Tage kostenlos ausprobieren.'",
-   "    answer: 'You can try Kiron <strong>free for 30 days</strong> — with the full range of functions and all modules.<br><br>' +\n            'The trial ends automatically. You do not have to cancel, and no payment details are needed ' +\n            'as long as you do not book a plan yourself. Any extension you have not booked yet can also be tried free for 30 days.'"
-  ],
-  [
    "    chip: 'Wie lange dauert die Einführung?',",
    "    chip: 'How long does the roll-out take?',"
-  ],
-  [
-   "    answer: 'Deutlich kürzer als bei klassischen ERP-Projekten:<br><br>' +\n            '<strong>Tag 1</strong> — 30 Minuten Live-Demo, direkt mit den Gründern<br>' +\n            '<strong>Tag 2–3</strong> — Artikel, Maschinen und Mitarbeiter anlegen (ca. 2 Stunden, machen Sie selbst)<br>' +\n            '<strong>Tag 4–7</strong> — Pilotphase, erste Aufträge laufen über Kiron<br>' +\n            '<strong>Tag 8</strong> — Vollbetrieb<br><br>' +\n            'Kein externer Berater, kein Implementierungsprojekt. Das Onboarding ist im Preis enthalten.'",
-   "    answer: 'Considerably shorter than a classic ERP project:<br><br>' +\n            '<strong>Day 1</strong> — a 30-minute live demo, straight with the founders<br>' +\n            '<strong>Days 2–3</strong> — create items, machines and staff (about 2 hours, you do it yourself)<br>' +\n            '<strong>Days 4–7</strong> — pilot phase, the first orders run through Kiron<br>' +\n            '<strong>Day 8</strong> — full operation<br><br>' +\n            'No external consultant, no implementation project. Onboarding is included in the price.'"
   ],
   [
    "    chip: 'Welche Module gibt es?',",
    "    chip: 'Which modules are there?',"
   ],
   [
-   "    answer: 'Neun integrierte Module: Stammdaten &amp; Dokumente, Verkauf &amp; Aufträge, Einkauf &amp; Beschaffung, ' +\n            'Lager &amp; Inventur, Produktion &amp; Shopfloor, LENA (KI), Engineering, Mobile App sowie Sicherheit &amp; Administration.<br><br>' +\n            'Dazu kommen Extensions für einzelne Branchen — etwa KFZ-Werkstatt, Spedition, Baumanager, Hausverwaltung oder WhatsApp Vertrieb. ' +\n            '<a href=\"#solution\" onclick=\"closeChat(true)\">Module ansehen →</a>'",
-   "    answer: 'Nine integrated modules: master data &amp; documents, sales &amp; orders, purchasing &amp; procurement, ' +\n            'inventory &amp; stocktaking, production &amp; shop floor, LENA (AI), engineering, mobile app and security &amp; administration.<br><br>' +\n            'On top of that there are extensions for individual industries — for example Vehicle Workshop, Freight Forwarding, Construction Manager, Property Management or WhatsApp Sales. ' +\n            '<a href=\"#solution\" onclick=\"closeChat(true)\">View the modules →</a>'"
-  ],
-  [
    "    chip: 'Was kann LENA?',",
    "    chip: 'What can LENA do?',"
-  ],
-  [
-   "    answer: 'Ich bin der KI-Assistent in Kiron und kenne Ihre Aufträge, Bestände und Lieferanten.<br><br>' +\n            'Ab <strong>Starter</strong>: Chat und Spracheingabe auf Deutsch, 2.500 Credits pro Monat.<br>' +\n            'Ab <strong>Professional</strong>: Mail-Klassifikation, Kassenzettel-OCR, Alerts, 15.000 Credits.<br>' +\n            'Ab <strong>Enterprise</strong>: Zeichnungs-Analyse und Dokument-Trainer, 60.000 Credits.<br><br>' +\n            'Zusätzliche Credits gibt es als Top-Up-Pack ab 320 € für 10.000 Credits.<br><br>' +\n            '<em>Hinweis: Hier auf der Website antworte ich aus einem festen Fragenkatalog — im Produkt arbeite ich auf Ihren echten Daten.</em>'",
-   "    answer: 'I am the AI assistant inside Kiron and I know your orders, stock and suppliers.<br><br>' +\n            'From <strong>Starter</strong>: chat and voice input, 2,500 credits per month.<br>' +\n            'From <strong>Professional</strong>: mail classification, receipt OCR, alerts, 15,000 credits.<br>' +\n            'From <strong>Enterprise</strong>: drawing analysis and document trainer, 60,000 credits.<br><br>' +\n            'Extra credits are available as a top-up pack from 320 € for 10,000 credits.<br><br>' +\n            '<em>Please note: here on the website I answer from a fixed set of questions — in the product I work on your real data.</em>'"
   ],
   [
    "    chip: 'DSGVO & Hosting',",
