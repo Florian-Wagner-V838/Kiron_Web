@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kiron — kiron.tech — The ERP for the people who actually produce</title>
-<meta name="description" content="Kiron digitises the shop floor of German SMEs. No enterprise ERP overhead, no consultants, no compromises. Ready to use in one day.">
+<meta name="description" content="Kiron is the ERP for manufacturing SMEs: sales, purchasing, inventory and finance in one system, with the AI assistant LENA. No enterprise-ERP overhead, no consultants.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="canonical" href="https://www.kiron.tech/en/">
 <link rel="alternate" hreflang="de" href="https://www.kiron.tech/">
@@ -212,6 +212,8 @@ p.light { color:var(--muted); }
 .module-status { font-family:var(--mono); font-size:9px; letter-spacing:2px; margin-top:16px; display:block; text-transform:uppercase; }
 .module-status.live { color:var(--greent); }
 .module-status.dev { color:#a8641f; }
+.module-status.plan { color:var(--muted); }
+.ext-group { font-family:var(--mono); font-size:10px; letter-spacing:3px; color:var(--greent); text-transform:uppercase; margin:40px 0 18px; padding-bottom:8px; border-bottom:1px solid var(--border); }
 .module-featured { background:linear-gradient(160deg, var(--mint2) 0%, var(--white) 100%); border-color:rgba(29,158,117,0.28); }
 .module-featured .module-num { color:rgba(29,158,117,0.10); }
 
@@ -551,9 +553,9 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
       The ERP for<br>the people who<br><em>actually produce.</em>
     </h1>
     <p class="hero-sub">
-      Kiron digitises your shop floor — no enterprise ERP overhead, 
-      no consultants, no six-month implementation project. 
-      Ready to use in one day.
+      Sales, purchasing, inventory and finance in one system — without enterprise-ERP overhead,
+      without consultants, without a months-long implementation project.
+      With the AI assistant LENA.
     </p>
     <div class="hero-actions">
       <button class="btn-primary" onclick="openModal()">
@@ -565,12 +567,12 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
 
     <div class="hero-stats">
       <div class="hstat">
-        <span class="hstat-val">1 day</span>
-        <span class="hstat-lbl">to the first job card</span>
+        <span class="hstat-val">1 system</span>
+        <span class="hstat-lbl">from quote to DATEV</span>
       </div>
       <div class="hstat">
-        <span class="hstat-val">-11h</span>
-        <span class="hstat-lbl">less admin per week</span>
+        <span class="hstat-val">DE · EN · PL</span>
+        <span class="hstat-lbl">interface in three languages</span>
       </div>
       <div class="hstat">
         <span class="hstat-val">from 199 €</span>
@@ -610,29 +612,29 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
 <!-- TICKER -->
 <div class="ticker">
   <div class="ticker-inner">
-    <span class="ticker-item">Shop floor manager</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">Job manager</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">Quotes & costing</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Sales & invoicing</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Purchasing & requisitions</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Inventory with batch & BBD</span><span class="ticker-sep">·</span>
     <span class="ticker-item">Finance & DATEV</span><span class="ticker-sep">·</span>
     <span class="ticker-item">LENA AI assistant</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">BOM & bills of materials</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">E-invoicing</span><span class="ticker-sep">·</span>
     <span class="ticker-item">Made in Germany</span><span class="ticker-sep">·</span>
     <span class="ticker-item">GDPR-native</span><span class="ticker-sep">·</span>
     <span class="ticker-item">GoBD-compliant</span><span class="ticker-sep">·</span>
     <span class="ticker-item">ISO 27001 data centres</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">Live in one day</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Cancel monthly</span><span class="ticker-sep">·</span>
     <!-- Duplicate for seamless loop -->
-    <span class="ticker-item">Shop floor manager</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">Job manager</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">Quotes & costing</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Sales & invoicing</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Purchasing & requisitions</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Inventory with batch & BBD</span><span class="ticker-sep">·</span>
     <span class="ticker-item">Finance & DATEV</span><span class="ticker-sep">·</span>
     <span class="ticker-item">LENA AI assistant</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">BOM & bills of materials</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">E-invoicing</span><span class="ticker-sep">·</span>
     <span class="ticker-item">Made in Germany</span><span class="ticker-sep">·</span>
     <span class="ticker-item">GDPR-native</span><span class="ticker-sep">·</span>
     <span class="ticker-item">GoBD-compliant</span><span class="ticker-sep">·</span>
     <span class="ticker-item">ISO 27001 data centres</span><span class="ticker-sep">·</span>
-    <span class="ticker-item">Live in one day</span><span class="ticker-sep">·</span>
+    <span class="ticker-item">Cancel monthly</span><span class="ticker-sep">·</span>
   </div>
 </div>
 
@@ -644,7 +646,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         <span class="sec-lbl">The problem</span>
         <h2 class="sec-title dark">Enterprise ERP is too big.<br><em>Excel too dangerous.</em></h2>
         <p class="lead">Tens of thousands of manufacturing SMEs in Germany run their shop floor, orders and inventory on Excel, WhatsApp and paper. It does not have to be that way.</p>
-        <p>Enterprise ERP vendors are too complex, too expensive and too rigid for your operation. Existing mid-market solutions such as Established ERP vendor or Classic ERP solution are dated and were never designed for modern manufacturing processes.</p>
+        <p>Enterprise ERP vendors are too complex, too expensive and too rigid for your business. Many existing mid-market solutions are outdated and not built for modern workflows.</p>
         <p>Kiron closes that gap — founded by Florian Wagner and Sebastian Schmoll, who know the problem from running their own production.</p>
 
         <div class="terminal-block">
@@ -667,8 +669,8 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
       <div class="problem-visual">
         <img class="problem-visual-img" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=700&q=85&fit=crop&crop=center" alt="Manufacturing shop floor">
         <div class="problem-badge">
-          -11h<br>
-          <span class="problem-badge-lbl">Admin/week</span>
+          1×<br>
+          <span class="problem-badge-lbl">enter once, never retype</span>
         </div>
       </div>
     </div>
@@ -680,7 +682,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
   <div class="container">
     <span class="sec-lbl">The product</span>
     <h2 class="sec-title light">What Kiron<br><em>does.</em></h2>
-    <p class="lead light-lead">From quote to post-costing. Nine modules, fully integrated — no module jungle, no isolated systems.</p>
+    <p class="lead light-lead">From quote to bookkeeping, fully integrated — no module jungle, no isolated tools. Each tile shows whether an area is live today or running as a pilot.</p>
 
     <div class="modules-grid">
       <!-- ROW 1: Starter -->
@@ -700,7 +702,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
         </div>
         <div class="module-name">Sales & orders</div>
-        <p class="module-desc">Quotes with volume pricing, status tracking through to order confirmation — one click. Invoices with automatic dunning, delivery notes with carrier labels (DHL, DPD, UPS). DATEV export.</p>
+        <p class="module-desc">Quote, order, delivery note and invoice as one document chain. Tax treatment per customer (domestic, EU, non-EU, reverse charge), prepayment and down-payment invoices, shipping menu with labels and dangerous-goods data, dunning.</p>
         <span class="module-status live">● From Starter</span>
       </div>
 
@@ -710,7 +712,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 100 7h5a3.5 3.5 0 110 7H6"/></svg>
         </div>
         <div class="module-name">Purchasing & procurement</div>
-        <p class="module-desc">Purchase requisitions on mobile with a photo, supplier orders with price comparison, goods receipt with certificate upload. Automatic three-way match: purchase order — delivery note — invoice. No nasty surprises.</p>
+        <p class="module-desc">Purchase requisitions, also on mobile with a photo and approval above a set amount, orders in packs, goods-receipt backlog per line. Supplier invoices are checked against order and goods receipt, with optional approval.</p>
         <span class="module-status live">● From Starter</span>
       </div>
 
@@ -721,7 +723,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20V8l6-4v4l6-4v4l6-4v16H2z"/><rect x="9" y="14" width="3" height="6"/><rect x="14" y="14" width="3" height="6"/></svg>
         </div>
         <div class="module-name">Inventory & stocktaking</div>
-        <p class="module-desc">Dashboard with stock levels and inventory value KPIs, audit-proof posting journal, stocktaking with mobile counting. From Professional: touch terminal (works offline too), batch quality control, expiry date monitoring with automatic picking order.</p>
+        <p class="module-desc">Batch, serial number and best-before date with first-expiry picking, several units per article, stocktaking at the desk and on the phone, stock value over time. New: stock-level suggestions from consumption, with season and trend.</p>
         <span class="module-status live">● From Starter (basic) · Professional (full)</span>
       </div>
 
@@ -732,7 +734,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         </div>
         <div class="module-name">Production & shop floor</div>
         <p class="module-desc">Plan and release production orders, capacity planning with conflict detection. Touch confirmation at the workstation: start, pause, done, scrap. Post-costing: planned vs. actual for every production step.</p>
-        <span class="module-status live">● From Professional</span>
+        <span class="module-status dev">◎ Pilot · activation on request</span>
       </div>
 
       <div class="module module-featured">
@@ -741,7 +743,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
         </div>
         <div class="module-name">LENA — AI assistant</div>
-        <p class="module-desc">Chat and voice input in plain language — LENA knows your orders, stock and suppliers. From Professional: mail classification, receipt OCR, alerts. From Enterprise: drawing analysis and document trainer.</p>
+        <p class="module-desc">Document intake by e-mail or upload: LENA recognises document type, partner and line items and remembers your customers’ article numbers. Chat and voice input. Drawing analysis as a pilot.</p>
         <span class="module-status live">● From Starter · grows with your plan</span>
       </div>
 
@@ -752,17 +754,17 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
         </div>
         <div class="module-name">Engineering</div>
-        <p class="module-desc">Cost calculation straight from your work steps. 3D model viewer (STEP, STL, OBJ, GLB) right in the browser. Design projects with milestones and team assignments.</p>
-        <span class="module-status live">● From Enterprise</span>
+        <p class="module-desc">Costing from work steps, design projects and the process manager run as a pilot. Live and bookable on its own: the 3D viewer for STEP, STL, OBJ and GLB right in the browser.</p>
+        <span class="module-status dev">◎ Pilot · 3D viewer live</span>
       </div>
 
       <div class="module">
         <div class="module-num">08</div>
         <div class="module-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2v20l2.5-1.5L10 22l2-1.5 2 1.5 2.5-1.5L19 22V2l-2.5 1.5L14 2l-2 1.5L10 2 7.5 3.5z"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg>
         </div>
-        <div class="module-name">Mobile App</div>
-        <p class="module-desc">Your ERP on a smartphone — just open it in the browser, no app store needed. Key figures, quick actions, mobile warehouse terminal with scanner — works without an internet connection too. Purchase requisition on the go: take a photo, enter the quantity, done.</p>
+        <div class="module-name">Finance & e-invoicing</div>
+        <p class="module-desc">DATEV export, bank statement import and payment matching, approval of supplier invoices with a stamp, GoBD-compliant archive. Create, validate and send e-invoices (XRechnung) — as an extension for 19 €.</p>
         <span class="module-status live">● From Starter</span>
       </div>
 
@@ -771,8 +773,8 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         <div class="module-icon">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
-        <div class="module-name">Security & administration</div>
-        <p class="module-desc">Two-factor login for every user, a permission system that controls who may see and edit what. From Professional: feedback straight from the application, 17 automatic system checks, secure connection of external services.</p>
+        <div class="module-name">Platform, mobile & security</div>
+        <p class="module-desc">Two-factor login and role-based permissions. In the browser on phone and tablet, no app store. Interface in German, English and Polish; every change shows up in the “What’s new” window.</p>
         <span class="module-status live">● From Starter (basic) · Professional (full)</span>
       </div>
     </div>
@@ -808,7 +810,9 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
             <ul style="list-style:none;font-size:13px;color:var(--muted);line-height:2;">
               <li>→ Quotes with volume pricing & PDF dispatch</li>
               <li>→ Orders with automatic requirements planning</li>
-              <li>→ Delivery notes with carrier labels (DHL, DPD, UPS)</li>
+              <li>→ Delivery notes with shipping menu: labels, packing list, dangerous goods</li>
+              <li>→ Tax treatment per customer: domestic, EU, non-EU, reverse charge</li>
+              <li>→ Prepayment, down-payment and final invoices</li>
               <li>→ Invoices & automatic dunning</li>
               <li>→ DATEV export (accounts receivable & payable)</li>
               <li>→ Incoming email — automatically matched to the right transaction</li>
@@ -821,14 +825,16 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
               <li>→ Purchase requisition — on the go, with a photo</li>
               <li>→ Supplier orders with price comparison</li>
               <li>→ Goods receipt with certificate upload</li>
-              <li>→ Three-way match: order — delivery — invoice</li>
+              <li>→ 3-way match: order — delivery — invoice</li>
+              <li>→ Orders in packs, goods-receipt backlog per line</li>
             </ul>
           </div>
 
           <div style="background:var(--white);padding:22px 24px;border:1px solid var(--border2);border-radius:12px;box-shadow:var(--shadow);">
             <div style="font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:8px;">Inventory, AI & security</div>
             <ul style="list-style:none;font-size:13px;color:var(--muted);line-height:2;">
-              <li>→ Inventory dashboard, posting journal, stocktaking</li>
+              <li>→ Inventory dashboard, posting journal, stocktaking (also on the phone)</li>
+              <li>→ Stock-level suggestions with season and trend</li>
               <li>→ LENA chat + voice input (2,500 credits)</li>
               <li>→ Smartphone app — just open it in the browser</li>
               <li>→ Two-factor login + permission management</li>
@@ -844,7 +850,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
 
           <div style="background:var(--white);padding:22px 24px;border:1px solid var(--border2);border-radius:12px;box-shadow:var(--shadow);">
-            <div style="font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:8px;">Production</div>
+            <div style="font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:8px;">Production (pilot)</div>
             <ul style="list-style:none;font-size:13px;color:var(--muted);line-height:2;">
               <li>→ Production dashboard with real-time KPIs</li>
               <li>→ Job manager with status flow & release gates</li>
@@ -880,7 +886,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
               <li>→ Every open item at a glance (requisition → order → payment)</li>
               <li>→ Archive supplier quotes</li>
               <li>→ Purchase requisition, driver log, warehouse terminal — all mobile</li>
-              <li>→ Feedback system, 17 automatic system checks</li>
+              <li>→ Feedback straight from the application</li>
             </ul>
           </div>
 
@@ -895,20 +901,20 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
           <div style="background:var(--white);padding:22px 24px;border:1px solid var(--border2);border-radius:12px;box-shadow:var(--shadow);">
             <div style="font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:8px;">Engineering</div>
             <ul style="list-style:none;font-size:13px;color:var(--muted);line-height:2;">
-              <li>→ Cost calculation straight from work steps</li>
+              <li>→ Costing directly from work steps (pilot)</li>
               <li>→ 3D model viewer (STEP, STL, OBJ, GLB)</li>
-              <li>→ Design projects with milestones</li>
-              <li>→ Engineering views for design engineers</li>
+              <li>→ Design projects with milestones (pilot)</li>
+              <li>→ Programme manager with engineering BOMs (EBOM)</li>
             </ul>
           </div>
 
           <div style="background:var(--white);padding:22px 24px;border:1px solid var(--border2);border-radius:12px;box-shadow:var(--shadow);">
             <div style="font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:8px;">LENA Premium & extras</div>
             <ul style="list-style:none;font-size:13px;color:var(--muted);line-height:2;">
-              <li>→ Drawing analysis (dimensions, tolerances, material)</li>
+              <li>→ Drawing analysis: dimensions, tolerances, material (pilot)</li>
               <li>→ Document trainer for your own document types</li>
               <li>→ 60,000 AI credits/month</li>
-              <li>→ Cost calculation, programme manager, API access, 7S Production, Process Manager &amp; Drawing Intelligence included</li>
+              <li>→ Programme manager included; costing, process manager and drawing analysis as a pilot</li>
               <li>→ Dedicated onboarding + 2 training sessions per year</li>
               <li>→ Phone support with SLA (8 h)</li>
             </ul>
@@ -925,32 +931,32 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
 <section class="section-how">
   <div class="container">
     <span class="sec-lbl">Onboarding</span>
-    <h2 class="sec-title dark">From demo to<br><em>full operation in 8 days.</em></h2>
+    <h2 class="sec-title dark">From the demo<br><em>to go-live.</em></h2>
 
     <div class="steps">
       <div class="step active">
         <div class="step-dot"></div>
-        <span class="step-n">Day 1</span>
+        <span class="step-n">Step 1</span>
         <div class="step-title">Live demo</div>
-        <p class="step-desc">30 minutes. No slide deck. We show Kiron live, using examples from your industry. Straight with the founders.</p>
+        <p class="step-desc">30 minutes. No slides. We show Kiron live — with your own documents. Directly with the founders.</p>
       </div>
       <div class="step active">
         <div class="step-dot"></div>
-        <span class="step-n">Days 2–3</span>
-        <div class="step-title">Set up the account</div>
-        <p class="step-desc">Create items, machines and staff. You do this yourself — it takes two hours. No IT service provider needed.</p>
+        <span class="step-n">Step 2</span>
+        <div class="step-title">Trial & master data</div>
+        <p class="step-desc">30 days with the package you chose. We take over articles and contacts from your lists. No IT service provider needed.</p>
       </div>
       <div class="step active">
         <div class="step-dot"></div>
-        <span class="step-n">Days 4–7</span>
-        <div class="step-title">Pilot phase</div>
-        <p class="step-desc">The first orders run through Kiron. Operators get a one-hour introduction. Tablets on the floor, QR codes printed.</p>
+        <span class="step-n">Step 3</span>
+        <div class="step-title">Guided start</div>
+        <p class="step-desc">The first documents run through Kiron together with us. Your staff get a briefing at their workplace.</p>
       </div>
       <div class="step active">
         <div class="step-dot"></div>
-        <span class="step-n">Day 8</span>
-        <div class="step-title">Full operation</div>
-        <p class="step-desc">Every order is in Kiron. The pile on your desk is gone. The shop floor supervisor stops calling. You already know.</p>
+        <span class="step-n">Step 4</span>
+        <div class="step-title">Day-to-day operation</div>
+        <p class="step-desc">Every process in Kiron. The pile on the desk is gone. New features arrive as updates, with nothing to install.</p>
       </div>
     </div>
   </div>
@@ -969,7 +975,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         <p class="light" style="font-size:15px;line-height:1.9;">Picture yourself on the shop floor at 7 in the morning. The shop floor supervisor asks: <em style="color:var(--ink);">"Boss, do we have the material for the Schmitz order?"</em> You pick up the phone, call purchasing, purchasing looks in Excel, calls back — 20 minutes later you know: no, still missing.</p>
         <p class="light" style="font-size:15px;line-height:1.9;">With LENA you type: <strong style="color:var(--ink);">"Is the material for Schmitz here?"</strong> — and three seconds later you have the answer. Including order status, delivery date and the note that another supplier has the same item 12 % cheaper.</p>
         <p class="light" style="font-size:15px;line-height:1.9;"><strong style="color:var(--ink);">LENA is not a search box.</strong> She is the colleague who knows your entire ERP — every order, every invoice, every stock level. She answers in plain language, in full sentences, and asks back when something is unclear.</p>
-        <p class="light" style="font-size:15px;line-height:1.9;">For your staff that means: <strong style="color:var(--ink);">photograph receipts</strong> instead of typing them up. <strong style="color:var(--ink);">Match emails automatically</strong> instead of forwarding them. <strong style="color:var(--ink);">Upload technical drawings</strong> and have the dimensions recognised automatically. Less admin, more value created.</p>
+        <p class="light" style="font-size:15px;line-height:1.9;">For your staff that means: <strong style="color:var(--ink);">photograph receipts</strong> instead of typing them up. <strong style="color:var(--ink);">Match emails automatically</strong> instead of forwarding them. <strong style="color:var(--ink);">Read in customer orders</strong> and have them matched to your own articles automatically. Less admin, more value created.</p>
       </div>
       <div>
         <div class="terminal-block" style="margin-top:0;">
@@ -1017,13 +1023,13 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
 <!-- PROOF -->
 <section class="section-proof" id="proof">
   <div class="container">
-    <span class="sec-lbl">The claim · your first 90 days</span>
+    <span class="sec-lbl">Our promise</span>
     <h2 class="sec-title dark">What Kiron<br><em>is built for.</em></h2>
 
     <div class="proof-grid">
-      <div class="proof-stat hi"><span class="proof-val">1 day</span><span class="proof-lbl">Onboarding</span><div class="proof-sub">Full operation from day 8</div></div>
-      <div class="proof-stat"><span class="proof-val">9</span><span class="proof-lbl">Modules</span><div class="proof-sub">fully integrated</div></div>
-      <div class="proof-stat hi"><span class="proof-val">17</span><span class="proof-lbl">System checks</span><div class="proof-sub">run automatically</div></div>
+      <div class="proof-stat hi"><span class="proof-val">1</span><span class="proof-lbl">Document chain</span><div class="proof-sub">from quote to DATEV</div></div>
+      <div class="proof-stat"><span class="proof-val">4</span><span class="proof-lbl">Extensions</span><div class="proof-sub">bookable on their own today</div></div>
+      <div class="proof-stat hi"><span class="proof-val">3</span><span class="proof-lbl">Languages</span><div class="proof-sub">German, English, Polish</div></div>
       <div class="proof-stat"><span class="proof-val">DE</span><span class="proof-lbl">Data storage</span><div class="proof-sub">Frankfurt am Main</div></div>
     </div>
 
@@ -1069,7 +1075,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         </tr>
         <tr>
           <td>Productive in</td>
-          <td class="c-ok">1 week</td>
+          <td class="c-ok">a few weeks</td>
           <td class="c-no">6–12 months</td>
           <td class="c-no">6–9 months</td>
           <td class="c-mid">2–4 months</td>
@@ -1077,7 +1083,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         </tr>
         <tr>
           <td>Real-time shop floor</td>
-          <td class="c-ok">✔ QR-Jobcards, Tablet-ready</td>
+          <td class="c-mid">◎ QR job cards, pilot</td>
           <td class="c-mid">⚠ Add-on module</td>
           <td class="c-no">✗ Not available</td>
           <td class="c-mid">⚠ Generic</td>
@@ -1085,7 +1091,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         </tr>
         <tr>
           <td>Usable without training</td>
-          <td class="c-ok">✔ 1h introduction</td>
+          <td class="c-ok">✔ Briefing at the workplace</td>
           <td class="c-no">✗ Weeks of training</td>
           <td class="c-no">✗ Several days of training</td>
           <td class="c-mid">⚠ 1–2 days</td>
@@ -1170,8 +1176,8 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         <span class="price-year" data-total="3,828 €"></span>
         <ul class="price-features">
           <li class="strong">Everything in Starter, plus:</li>
-          <li class="strong">Production: job manager, capacity planning, shop floor</li>
-          <li>Post-costing (planned vs. actual)</li>
+          <li class="strong">Production: job manager, capacity planning, shop floor (pilot)</li>
+          <li>Post-costing: plan vs. actual (pilot)</li>
           <li>Extended inventory: terminal, transfers, expiry dates, batch QC</li>
           <li class="strong">LENA: mail classification, receipt OCR, alerts</li>
           <li>15,000 AI credits</li>
@@ -1189,10 +1195,10 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
         <span class="price-year" data-total="7,668 €"></span>
         <ul class="price-features">
           <li class="strong">Everything in Professional, plus:</li>
-          <li class="strong">Engineering: cost calculation, 3D model viewer</li>
-          <li>LENA: drawing analysis, document trainer</li>
+          <li class="strong">Programme manager and 3D model viewer</li>
+          <li>LENA: document trainer, drawing analysis (pilot)</li>
           <li>60,000 AI credits</li>
-          <li class="strong">Cost calculation, programme manager, API access, 7S Production, Process Manager &amp; Drawing Intelligence included</li>
+          <li class="strong">Costing and process manager included as a pilot</li>
           <li>Dedicated onboarding + 2 training sessions per year</li>
           <li>Phone support with SLA (8 h)</li>
           <li class="strong">Additional user: 12 €/mo</li>
@@ -1209,104 +1215,147 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
   <div class="container">
     <span class="sec-lbl">Extensions</span>
     <h2 class="sec-title light">Your Kiron.<br><em>Your industry.</em></h2>
-    <p class="lead light-lead">Pick the extensions that fit your processes. They all work on the same data — your Kiron ERP. Every extension can be added individually, cancelled monthly and tried free for 30 days.</p>
+<p class="lead light-lead">Choose the extensions that fit your processes. They all work on the same data — your Kiron ERP. Each tile shows whether an extension is bookable today, running as a pilot or still being planned.</p>
 
+    <div class="ext-group">Bookable today · add individually, cancel monthly</div>
     <div class="modules-grid">
-      <!-- Branchen-Extensions -->
-      <div class="module">
-        <div class="module-num">🏗</div>
-        <div class="module-name">Construction Manager</div>
-        <p class="module-desc">Trade kanban board, tradesperson pool, defect list with photo upload, handover records and mobile site documentation. Orders straight from the ticket.</p>
-        <span class="module-status live" style="color:var(--greent);">89 €/mo</span>
-      </div>
-      <div class="module">
-        <div class="module-num">🔧</div>
-        <div class="module-name">Vehicle Workshop</div>
-        <p class="module-desc">Kanban job board, vehicle management, time tracking and a digital workshop card. From the customer call to vehicle handover.</p>
-        <span class="module-status live" style="color:var(--greent);">49 €/mo</span>
-      </div>
-      <div class="module">
-        <div class="module-num">🚛</div>
-        <div class="module-name">Freight Forwarding</div>
-        <p class="module-desc">Live fleet tracking, route management, ETA calculation and automatic linking of delivery notes. Consignment notes at the touch of a button.</p>
-        <span class="module-status live" style="color:var(--greent);">69 €/mo</span>
-      </div>
-      <div class="module">
-        <div class="module-num">⛴</div>
-        <div class="module-name">Inland Shipping</div>
-        <p class="module-desc">Live AIS tracking on the Rhine and the canal network. Water level feed with a low-water warning when draught becomes critical.</p>
-        <span class="module-status live" style="color:var(--greent);">79 €/mo</span>
-      </div>
       <div class="module">
         <div class="module-num">🏠</div>
         <div class="module-name">Property Management</div>
-        <p class="module-desc">Property master data, tenancy management, service charge statements, maintenance tickets and automatic dunning.</p>
-        <span class="module-status live" style="color:var(--greent);">59 €/mo</span>
+        <p class="module-desc">Properties and units, rental contracts with digital signature, handover and landlord certificate as PDF. In productive use with customers.</p>
+        <span class="module-status live">● 59 €/mo · bookable</span>
       </div>
       <div class="module">
-        <div class="module-num">📐</div>
-        <div class="module-name">Design Office</div>
-        <p class="module-desc">CAD file management with version control and order management for design engineers without their own production. Focused on the engineering workflow.</p>
-        <span class="module-status live" style="color:var(--greent);">49 €/mo</span>
+        <div class="module-num">🗂</div>
+        <div class="module-name">Projects & programme manager</div>
+        <p class="module-desc">Programmes, build states, engineering BOMs (EBOM) and Kanban boards for manufacturing teams.</p>
+        <span class="module-status live">● 39 €/mo · included in Enterprise</span>
+      </div>
+      <div class="module">
+        <div class="module-num">🧊</div>
+        <div class="module-name">3D data & viewer</div>
+        <p class="module-desc">View STEP, STL, OBJ and GLB right in the browser, with assembly tree, stored on the article.</p>
+        <span class="module-status live">● 29 €/mo · bookable</span>
+      </div>
+      <div class="module">
+        <div class="module-num">🧾</div>
+        <div class="module-name">E-invoicing</div>
+        <p class="module-desc">Create, validate and send an XRechnung from the normal invoice. Validation report and proof of dispatch stay with the invoice.</p>
+        <span class="module-status live">● 19 €/mo · bookable</span>
+      </div>
+    </div>
+
+    <div class="ext-group">Pilot · in the product, activation on request</div>
+    <div class="modules-grid">
+      <div class="module">
+        <div class="module-num">🔑</div>
+        <div class="module-name">Tenant portal</div>
+        <p class="module-desc">Own access for tenants: view and sign the contract, download documents, submit requests and proofs.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+      <div class="module">
+        <div class="module-num">🤝</div>
+        <div class="module-name">Supplier portal</div>
+        <p class="module-desc">Suppliers answer requests, submit prices and exchange documents — in their own access, with clarifications and countersigning.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+      <div class="module">
+        <div class="module-num">🪪</div>
+        <div class="module-name">Customer portal</div>
+        <p class="module-desc">Your customers see quotes, orders and invoices in their own access.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+      <div class="module">
+        <div class="module-num">📇</div>
+        <div class="module-name">CRM</div>
+        <p class="module-desc">Prospects, opportunities in a funnel and follow-ups — on the same contact as quote and invoice.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
       </div>
       <div class="module">
         <div class="module-num">💬</div>
         <div class="module-name">WhatsApp Sales</div>
         <p class="module-desc">Customer enquiries via WhatsApp straight in the ERP — LENA records the enquiry, matches it to the right transaction and suggests quote line items. Requires your own Meta business account; Meta conversation fees are settled directly with Meta.</p>
-        <span class="module-status live" style="color:var(--greent);">49 €/mo</span>
+        <span class="module-status dev">◎ Pilot · on request</span>
       </div>
       <div class="module">
-        <div class="module-num">🏆</div>
-        <div class="module-name">Gamification</div>
-        <p class="module-desc">Points, badges and leaderboards for motivated teams. Daily streaks and team challenges. Particularly effective in production.</p>
-        <span class="module-status live" style="color:var(--greent);">19 €/mo</span>
-      </div>
-      <!-- Feature-Extensions -->
-      <div class="module">
-        <div class="module-num">🖼</div>
-        <div class="module-name">Drawing-Intelligence</div>
-        <p class="module-desc">LENA analyses your technical drawings — recognising dimensions, tolerances and material. Transfer the recognised data straight into the item master.</p>
-        <span class="module-status live" style="color:var(--greent);">79 €/mo · included in Enterprise</span>
+        <div class="module-num">🏗</div>
+        <div class="module-name">Construction manager & site log</div>
+        <p class="module-desc">Trade kanban board, tradesperson pool, defect list with photo upload, handover records and mobile site documentation. Orders straight from the ticket.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
       </div>
       <div class="module">
-        <div class="module-num">⚙</div>
-        <div class="module-name">Process Manager</div>
-        <p class="module-desc">Model your own business processes visually: steps, owners, escalation rules. Attach processes to orders and projects.</p>
-        <span class="module-status live" style="color:var(--greent);">39 €/mo · included in Enterprise</span>
-      </div>
-      <div class="module">
-        <div class="module-num">🚗</div>
-        <div class="module-name">Driver App</div>
-        <p class="module-desc">Dedicated app for drivers: GPS driver log, barcode scanner, photo documentation and mobile approvals. Works without an internet connection too.</p>
-        <span class="module-status live" style="color:var(--greent);">29 €/mo</span>
+        <div class="module-num">🔧</div>
+        <div class="module-name">Vehicle Workshop</div>
+        <p class="module-desc">Kanban job board, vehicle management, time tracking and a digital workshop card. From the customer call to vehicle handover.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
       </div>
       <div class="module">
         <div class="module-num">🚐</div>
         <div class="module-name">Fleet</div>
         <p class="module-desc">Vehicle master data, driving licence checks, driver log and GPS. Automatic reminders for TÜV inspection, insurance and lease expiry.</p>
-        <span class="module-status live" style="color:var(--greent);">29 €/mo</span>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+      <div class="module">
+        <div class="module-num">📐</div>
+        <div class="module-name">Design Office</div>
+        <p class="module-desc">CAD file management with version control and order management for design engineers without their own production. Focused on the engineering workflow.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+      <div class="module">
+        <div class="module-num">⚙</div>
+        <div class="module-name">Process Manager</div>
+        <p class="module-desc">Model your own business processes visually: steps, owners, escalation rules. Attach processes to orders and projects.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+      <div class="module">
+        <div class="module-num">🖼</div>
+        <div class="module-name">Drawing-Intelligence</div>
+        <p class="module-desc">LENA analyses your technical drawings — recognising dimensions, tolerances and material. Transfer the recognised data straight into the item master.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+      <div class="module">
+        <div class="module-num">🏆</div>
+        <div class="module-name">Gamification</div>
+        <p class="module-desc">Points, badges and leaderboards for motivated teams. Daily streaks and team challenges. Particularly effective in production.</p>
+        <span class="module-status dev">◎ Pilot · on request</span>
+      </div>
+    </div>
+
+    <div class="ext-group">Planned · not yet available</div>
+    <div class="modules-grid">
+      <div class="module">
+        <div class="module-num">🚛</div>
+        <div class="module-name">Freight Forwarding</div>
+        <p class="module-desc">Live fleet tracking, route management, ETA calculation and automatic linking of delivery notes. Consignment notes at the touch of a button.</p>
+        <span class="module-status plan">○ Planned</span>
+      </div>
+      <div class="module">
+        <div class="module-num">⛴</div>
+        <div class="module-name">Inland Shipping</div>
+        <p class="module-desc">Live AIS tracking on the Rhine and the canal network. Water level feed with a low-water warning when draught becomes critical.</p>
+        <span class="module-status plan">○ Planned</span>
+      </div>
+      <div class="module">
+        <div class="module-num">🚗</div>
+        <div class="module-name">Driver App</div>
+        <p class="module-desc">Dedicated app for drivers: GPS driver log, barcode scanner, photo documentation and mobile approvals. Works without an internet connection too.</p>
+        <span class="module-status plan">○ Planned</span>
       </div>
       <div class="module">
         <div class="module-num">🏭</div>
         <div class="module-name">7S Production</div>
         <p class="module-desc">Lean manufacturing to 7S for your production: shop floor area map, audit wizard, hazardous substance registry and an eight-week trend.</p>
-        <span class="module-status live" style="color:var(--greent);">59 €/mo · included in Enterprise</span>
+        <span class="module-status plan">○ Planned</span>
       </div>
       <div class="module">
-        <div class="module-num">📸</div>
-        <div class="module-name">Site Documentation</div>
-        <p class="module-desc">Mobile-first documentation for the building site: daily reports, photo upload, defect list, handover records, GPS tracking and a weather log.</p>
-        <span class="module-status live" style="color:var(--greent);">29 €/mo</span>
-      </div>
-      <div class="module module-featured">
         <div class="module-num">📊</div>
-        <div class="module-name">Nexara Restructuring</div>
+        <div class="module-name">Restructuring</div>
         <p class="module-desc">Restructuring planning with AI support: crisis clock, measure tracking, financial plan tables. LENA assists as a consultant. For restructuring advisers and managing directors.</p>
-        <span class="module-status live" style="color:var(--greent);">149 €/mo</span>
+        <span class="module-status plan">○ Planned</span>
       </div>
     </div>
 
-    <p style="color:var(--muted);font-size:13px;margin-top:24px;text-align:center;">Every extension can be added individually · cancellable monthly · 30-day free trial · all prices incl. VAT.</p>
+    <p style="color:var(--muted);font-size:13px;margin-top:24px;text-align:center;">Bookable extensions: add individually · cancel monthly · 30-day free trial · all prices incl. VAT</p>
   </div>
 </section>
 
@@ -1319,11 +1368,11 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
     <div class="faq-grid">
       <div class="faq-item">
         <div class="faq-q">How long does the roll-out really take?</div>
-        <p class="faq-a">One day — and that is not a marketing promise. On day 1 you create your machines, staff and items (2–3 hours). On day 2 the first orders start. On day 8 you are in full operation. No consultant. No project. No IT department.</p>
+        <p class="faq-a">A few weeks instead of months. How fast depends mostly on the state of your master data — we take over articles and contacts from your lists. No consultant. No project. No IT department.</p>
       </div>
       <div class="faq-item">
         <div class="faq-q">Can I try Kiron free of charge first?</div>
-        <p class="faq-a">Yes — for 30 days, with the full range of functions and all modules. The trial ends automatically: you do not have to cancel, and as long as you do not book a plan yourself, no costs arise. Any extension you have not booked yet can also be tried free for 30 days.</p>
+        <p class="faq-a">Yes — for 30 days, with the scope of the package you choose. The trial ends automatically: you do not have to cancel, and as long as you do not book a plan yourself, no costs arise. Any extension you have not booked yet can also be tried free for 30 days.</p>
       </div>
       <div class="faq-item">
         <div class="faq-q">What happens if I cancel — do I get my data?</div>
@@ -1335,7 +1384,7 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
       </div>
       <div class="faq-item">
         <div class="faq-q">Which industries is Kiron suitable for?</div>
-        <p class="faq-a">Primarily: mechanical engineering, metalworking, plastics, special-purpose machinery, wood & furniture. Rule of thumb: if you have orders, machines and staff, Kiron fits. If you run series production of 10,000 units a day, an enterprise ERP is the better place for you.</p>
+        <p class="faq-a">Primarily: mechanical engineering, metalworking, plastics, composites, special-purpose machinery, wood & furniture and the trade in technical goods. Rule of thumb: if you have orders, machines and staff, Kiron fits. If you run series production of 10,000 units a day, an enterprise ERP is the better place for you.</p>
       </div>
       <div class="faq-item">
         <div class="faq-q">What does the roll-out cost on top?</div>
@@ -1343,11 +1392,11 @@ footer { background:var(--paper2); border-top:1px solid var(--border); padding:6
       </div>
       <div class="faq-item">
         <div class="faq-q">What is LENA and what does she cost?</div>
-        <p class="faq-a">LENA is your AI assistant — included from Starter with 2,500 credits a month for chat and voice input. Professional adds 15,000 credits, mail classification and receipt OCR. Top-up packs from 320 € for 10,000 credits can be added at any time.</p>
+        <p class="faq-a">LENA is your AI assistant — included from Starter with 2,500 credits a month for chat and voice input. Professional adds 15,000 credits, mail classification and receipt OCR. Additional credits are billed by usage.</p>
       </div>
       <div class="faq-item">
         <div class="faq-q">What are extensions and how do they work?</div>
-        <p class="faq-a">Extensions are industry modules (Vehicle Workshop, Freight Forwarding, Construction Manager, Property Management, …) and feature add-ons (WhatsApp Sales, Gamification, Drawing Intelligence, …). They are added individually at the monthly price shown, run on the same data and can be cancelled monthly. Any extension you have not booked yet can be tried free for 30 days. Enterprise already includes cost calculation, programme manager, API access, 7S Production, Process Manager and Drawing Intelligence.</p>
+        <p class="faq-a">Extensions are industry modules and feature add-ons on the same data base. Bookable on their own today: property management, projects &amp; programme manager, 3D viewer and e-invoicing — at the stated monthly price, cancellable monthly, free to test for 30 days. Further extensions such as car workshop, fleet, construction manager or WhatsApp sales exist in the product and are activated as a pilot on request. The programme manager is included in Enterprise.</p>
       </div>
     </div>
   </div>
@@ -1674,26 +1723,26 @@ const CHAT_TOPICS = [
   {
     key: 'test',
     chip: 'Try it for 30 days',
-    answer: 'You can try Kiron <strong>free for 30 days</strong> — with the full range of functions and all modules.<br><br>' +
+    answer: 'You can try Kiron <strong>free for 30 days</strong> — with the scope of the package you choose.<br><br>' +
             'The trial ends automatically. You do not have to cancel, and no payment details are needed ' +
             'as long as you do not book a plan yourself. Any extension you have not booked yet can also be tried free for 30 days.'
   },
   {
     key: 'einfuehrung',
     chip: 'How long does the roll-out take?',
-    answer: 'Considerably shorter than a classic ERP project:<br><br>' +
-            '<strong>Day 1</strong> — a 30-minute live demo, straight with the founders<br>' +
-            '<strong>Days 2–3</strong> — create items, machines and staff (about 2 hours, you do it yourself)<br>' +
-            '<strong>Days 4–7</strong> — pilot phase, the first orders run through Kiron<br>' +
-            '<strong>Day 8</strong> — full operation<br><br>' +
+    answer: 'A few weeks instead of months:<br><br>' +
+            '<strong>Step 1</strong> — 30-minute live demo with your own documents, directly with the founders<br>' +
+            '<strong>Step 2</strong> — 30-day trial with the package you choose; we take over articles and contacts from your lists<br>' +
+            '<strong>Step 3</strong> — guided start, the first documents run through Kiron together with us<br>' +
+            '<strong>Step 4</strong> — day-to-day operation, new features arrive as updates<br><br>' +
             'No external consultant, no implementation project. Onboarding is included in the price.'
   },
   {
     key: 'module',
     chip: 'Which modules are there?',
-    answer: 'Nine integrated modules: master data &amp; documents, sales &amp; orders, purchasing &amp; procurement, ' +
-            'inventory &amp; stocktaking, production &amp; shop floor, LENA (AI), engineering, mobile app and security &amp; administration.<br><br>' +
-            'On top of that there are extensions for individual industries — for example Vehicle Workshop, Freight Forwarding, Construction Manager, Property Management or WhatsApp Sales. ' +
+    answer: 'Live: master data &amp; documents, sales &amp; orders, purchasing &amp; procurement, ' +
+            'inventory &amp; stocktaking, finance &amp; e-invoicing, LENA (AI) and platform, mobile &amp; security. As a pilot: production &amp; shop floor and engineering.<br><br>' +
+            'Extensions bookable today: property management, projects &amp; programme manager, 3D viewer and e-invoicing; further industry modules as a pilot on request. ' +
             '<a href="#solution" onclick="closeChat(true)">View the modules →</a>'
   },
   {
@@ -1702,8 +1751,8 @@ const CHAT_TOPICS = [
     answer: 'I am the AI assistant inside Kiron and I know your orders, stock and suppliers.<br><br>' +
             'From <strong>Starter</strong>: chat and voice input, 2,500 credits per month.<br>' +
             'From <strong>Professional</strong>: mail classification, receipt OCR, alerts, 15,000 credits.<br>' +
-            'From <strong>Enterprise</strong>: drawing analysis and document trainer, 60,000 credits.<br><br>' +
-            'Extra credits are available as a top-up pack from 320 € for 10,000 credits.<br><br>' +
+            'From <strong>Enterprise</strong>: document trainer, 60,000 credits; drawing analysis as a pilot.<br><br>' +
+            'Additional credits are billed by usage.<br><br>' +
             '<em>Please note: here on the website I answer from a fixed set of questions — in the product I work on your real data.</em>'
   },
   {
